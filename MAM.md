@@ -1,4 +1,4 @@
 
-Problématique
-Etat de l'art
-Propositions
+ * Problématique
+ * Etat de l'art
+ * Propositions
