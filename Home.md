@@ -14,7 +14,7 @@ The technical constraints are as follows
 [CityMatrix](https://www.media.mit.edu/publications/citymatrix/) is an interactive model designed by CityScope to facilitate decision making for urban planing at the neighborhood scale. The goal is to allow a non urban specialist to gain knowledge on a given neighborhood situation and to build solutions improving such a situation. CityMatrix offers an interactive physical model together with a vertical display presenting indicators summarizing and evaluation of the current situation.
 
 <p style="text-align:center;">
-<img src="Pictures/CityMatrix.jpg" alt="CityMatrix" width="600"/>
+![](https://raw.githubusercontent.com/VCityTeam/UD-SV/master/UD-Doc/Projects/MAM-Erasme-bootstrap/Pictures/CityMatrix.jpg)
 </p>
 
 When the physical model is interactively modified by a CityMatrix user the display will reflect in real time the new value of indicators enabling an immmediate evalution of the new situation. In some cases a CityMatrix provided AI can assist the user in discovering a more optimal solution.
