@@ -1,1 +1,1 @@
- 
+ DatAgora is a project where the goals are to create a space costless in order to make a network with commons values (charter,méthod of reproductibility, openness to civil society). This places involve bricks wich may be technical and scientific that could be duplicate and reuse in futur experimentations.
