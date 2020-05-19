@@ -14,7 +14,7 @@ The technical constraints are as follows
 [CityMatrix](https://www.media.mit.edu/publications/citymatrix/) is an interactive model designed by CityScope to facilitate decision making for urban planing at the neighborhood scale. The goal is to allow a non urban specialist to gain knowledge on a given neighborhood situation and to build solutions improving such a situation. CityMatrix offers an interactive physical model together with a vertical display presenting indicators summarizing and evaluation of the current situation.
 
 <p style="text-align:center;">
-
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/CityMatrix.jpg" alt="CityIO" width="600"/>
 </p>
 
 When the physical model is interactively modified by a CityMatrix user the display will reflect in real time the new value of indicators enabling an immmediate evalution of the new situation. In some cases a CityMatrix provided AI can assist the user in discovering a more optimal solution.
@@ -44,7 +44,7 @@ This "interactive-model" project requires an equipement similar to one used by C
   - to realize some (virtual) drawings on the surface
   - to display a simulated shadow parametrized by user input
 <p style="text-align:center;">
-<img src="Pictures/InteractiveModel.png" alt="Interactive model" width="600"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/InteractiveModel.png" alt="Interactive model" width="600"/>
 </p>
 This type of project can only work with physical models of limited size. Nevetheless the ability to draw on the surface and/or to take geometrical measures can be a valuable type of input to some numerical models...
 
