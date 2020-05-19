@@ -64,3 +64,16 @@ To answer at that issues there are 3 augmented models style :
 1. Complexe model : Dynamic water
 2. White model : Mapping
 3. Virtual model
+
+### Augmented model : Participatory use of the augmented city
+As part of Anthropocene school, this workspace was propose by teachers and researchers in town planning, architecture, and communicatio. The aim was to reunited students of many discipline to bring a largest choice of proposal as for our link with campus or futur Learning Centre. 
+
+The workshop was plan with 6 multidisciplinary groups
+Interaction with new buildings to plan in it and be more familiar with it.
+This project work in 2 phases: 
+- The projection on the roof of the model of each floors of the building to see his layout.
+- A screen to show a 3D view of the inside.
+With this two interaction this will simulate the liberty of movement in the building.
+This project work with a camera on the top of the model who will catch our marker’s position. With this data the screen show the inside of the building where is placed our marker. The user is free to move the Lego everywhere and visite the building of his choice. **Technologies use** : Unity and the library OpenCV
+
+###
