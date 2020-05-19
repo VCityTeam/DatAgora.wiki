@@ -51,3 +51,16 @@ This type of project can only work with physical models of limited size. Nevethe
 ### Paperzoom
 The [Paperzoom](https://www.erasme.org/paper-zoom) project ([open sources](https://github.com/urbanlab/paperzoom)).
 
+### MAA : Fluvial mobility
+This project have the goal to develop self-governing barge in Europe.
+
+Numerous problematics : 
+* flow : merchandise management, interchange
+* Energy : Autonomous management restocking of barges in electricity 
+* Network & communication : Navigation management of barges during complexe situation
+* Fluid physics : Manoeuvrability (flow, wind...)
+
+To answer at that issues there are 3 augmented models style :
+1. Complexe model : Dynamic water
+2. White model : Mapping
+3. Virtual model
