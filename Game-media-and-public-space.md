@@ -60,7 +60,7 @@ Numerous problematics :
 * Network & communication : Navigation management of barges during complexe situation
 * Fluid physics : Manoeuvrability (flow, wind...)
 <p style="text-align:center;">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/Flow.PNG" alt="Interactive model" width="600"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/Flow.PNG" alt="Interactive model" width="300"/>
 </p>
 To answer at that issues there are 3 augmented models style :
 1. Complexe model : Dynamic water
@@ -79,7 +79,7 @@ This project work in 2 phases:
 With this two interaction this will simulate the liberty of movement in the building.
 This project work with a camera on the top of the model who will catch our marker’s position. With this data the screen show the inside of the building where is placed our marker. The user is free to move the Lego everywhere and visite the building of his choice. **Technologies use** : Unity and the library OpenCV
 <p style="text-align:center;">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/AugmentedModel.PNG" alt="Interactive model" width="600"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/AugmentedModel.PNG" alt="Interactive model" width="400"/>
 </p>
 
 ### LabXP Confluence model
