@@ -77,4 +77,4 @@ This project work in 2 phases:
 With this two interaction this will simulate the liberty of movement in the building.
 This project work with a camera on the top of the model who will catch our marker’s position. With this data the screen show the inside of the building where is placed our marker. The user is free to move the Lego everywhere and visite the building of his choice. **Technologies use** : Unity and the library OpenCV
 
-###
+### LabXP Confluence model
