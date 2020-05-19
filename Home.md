@@ -4,8 +4,8 @@
 That experimentations have the goal to give some visibility to the web site but also for act of science popularization.
 
 <p style="text-align:center;">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Home.png" alt="Home" width="600"/>
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Home2.png" alt="Home" width="600"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Home.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Home2.png" alt="Home" width="300"/>
 </p>
 
 
