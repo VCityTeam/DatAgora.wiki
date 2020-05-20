@@ -83,3 +83,5 @@ This project work with a camera on the top of the model who will catch our marke
 </p>
 
 ### LabXP Confluence model
+
+### HoloLens 2
