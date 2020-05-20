@@ -92,6 +92,9 @@ Apple has a large Ar platform, with hundreds of millions of AR-enabled devices, 
 
 * Complete Anatomy
 This application give the possibility to visualize the human body in intricate detail to learn more about its every part. (Motion capture on Ipad Pro)
+<p style="text-align:right;">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/CompleteAnatomy.PNG" alt="Interactive model" width="200"/>
+</p>
 
 * IKEA Place
 You can place Ikea products in your home if it fit well.(On the new iPad Pro with LiDAR Scanner)
