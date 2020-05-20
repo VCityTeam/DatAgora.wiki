@@ -86,3 +86,15 @@ This project work with a camera on the top of the model who will catch our marke
 
 ### HoloLens 2
 Hololens 2 is an helmet of immersive mixed reality developed by Microsoft. He is specialy use for professionals in there jobs. he utilizes mixed reality for site productivity by providing precise alignment of holographic data on the job site, enabling workers to review their models overlaid in the context of the physical environment.
+
+### Augmented reality Apple
+Apple has a large Ar platform, with hundreds of millions of AR-enabled devices, as well as thousands of AR apps one the App Store.
+
+* Complete Anatomy
+This application give the possibility to visualize the human body in intricate detail to learn more about its every part. (Motion capture on Ipad Pro)
+
+* IKEA Place
+You can place Ikea products in your home if it fit well.(On the new iPad Pro with LiDAR Scanner)
+
+* Hot Lava
+The classic hot lava game on Apple arcade. it turn your living room into lava-filled obstacle course. You have to race your character throught the course, boucing off both real and virtual objects to complete it 
