@@ -1,4 +1,5 @@
  - [[Game-media-and-public-space|https://github.com/VCityTeam/DatAgora/wiki/Game-media-and-public-space]]
+ - [[Three exemple of use case|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
 
 Software components
  - [[UD-SV|https://github.com/MEPP-team/UD-SV]]
