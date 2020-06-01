@@ -1,5 +1,5 @@
  - [[DatAgora principle|https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle]]
- - [[Game-media-and-public-space|https://github.com/VCityTeam/DatAgora/wiki/Game-media-and-public-space]]
+ - [[Game-mediation-and-public-space|https://github.com/VCityTeam/DatAgora/wiki/Game-media-and-public-space]]
  - [[Three exemple of use case|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
 
 Software components
