@@ -77,3 +77,4 @@ They realized the different problems that their proposal raised: The aim was not
 Hololens 2 is an helmet of immersive mixed reality developed by Microsoft. He is specialy use for professionals in there jobs. he utilizes mixed reality for site productivity by providing precise alignment of holographic data on the job site, enabling workers to review their models overlaid in the context of the physical environment.
 ### My Social Box :  Wrapper carto 3D
 
+
