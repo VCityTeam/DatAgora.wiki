@@ -83,30 +83,9 @@ This project work with a camera on the top of the model who will catch our marke
 </p>
 
 ### LabXP Confluence model
+The aim of this project was to share Gamagora's ideas with those of students from other courses: the master MUSE (Urban Mediation, Knowledge and Expertise) and the master GeoNum (Digital Geography). The idea of this collaboration is to put the game at the service of concrete objectives and real data. The last step of the project is a 4-day hackaton to produce together concepts and technological bricks, which will take place soon.
 
 ### HoloLens 2
 Hololens 2 is an helmet of immersive mixed reality developed by Microsoft. He is specialy use for professionals in there jobs. he utilizes mixed reality for site productivity by providing precise alignment of holographic data on the job site, enabling workers to review their models overlaid in the context of the physical environment.
-
-### Augmented reality Apple
-Apple has a large Ar platform, with hundreds of millions of AR-enabled devices, as well as thousands of AR apps one the App Store.
-
-* Complete Anatomy
-This application give the possibility to visualize the human body in intricate detail to learn more about its every part. (Motion capture on Ipad Pro)
-<p align="center">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/CompleteAnatomy.PNG" alt="Interactive model" width="250"/>
-</p>
-
-* IKEA Place
-You can place Ikea products in your home if it fit well.(On the new iPad Pro with LiDAR Scanner)
-<p align="center">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/IkeaPlace.PNG" alt="Interactive model" width="250"/>
-</p>
-
-* Hot Lava
-The classic hot lava game on Apple arcade. it turn your living room into lava-filled obstacle course. You have to race your character throught the course, boucing off both real and virtual objects to complete it.
-<p align="center">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/hotLava.PNG" alt="Interactive model" width="250"/>
-</p>
-
 ### My Social Box :  Wrapper carto 3D
 
