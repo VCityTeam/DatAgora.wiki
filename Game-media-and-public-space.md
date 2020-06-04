@@ -2,7 +2,9 @@
 Little presentation of this page
 
 ## State of the art projects
- 
+- [[Simulation|https://github.com/VCityTeam/DatAgora/wiki/Simulation]]
+- [[New technologies|https://github.com/VCityTeam/DatAgora/wiki/New-technologies]]
+- [[Augmented Models|https://github.com/VCityTeam/DatAgora/wiki/Augmented-models]]
  
 ### Paperzoom
 The [Paperzoom](https://www.erasme.org/paper-zoom) project ([open sources](https://github.com/urbanlab/paperzoom)).
