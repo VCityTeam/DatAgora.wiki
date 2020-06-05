@@ -12,6 +12,9 @@ Ces trois dispositifs peuvent être complétés par des dispositifs complémenta
 
 La notion d'échelle est laissée comme variable libre. 
 
+Se mettre d'accord sur une définition sur la notion de tangible. 
+
+
 ### CityScope
 The projects of [CityScope (MIT lab)](https://www.media.mit.edu/projects/cityscope/overview/) (dedicated to solving spatial design and urban planning challenges) usually follow a dual city representation framework that uses both 
    * a physical model of the city map, based on a regular grid decomposition, enabling the detection of various modules (representing building units possibly made in Lego blocks) that users can freely move around the city map
