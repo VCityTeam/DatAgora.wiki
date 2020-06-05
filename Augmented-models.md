@@ -13,6 +13,8 @@ Ces trois dispositifs peuvent être complétés par des dispositifs complémenta
 La notion d'échelle est laissée comme variable libre. 
 
 Se mettre d'accord sur une définition sur la notion de tangible. 
+Notion de retour de force/ haptique. 
+
 
 
 ### CityScope
