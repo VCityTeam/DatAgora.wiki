@@ -1,7 +1,12 @@
 Les entrées
-# Maquette expérimentales (ex MURI ou maquette qui sert à faire des essais en soufflerie par exemple); il y a aussi l'ardèche en miniature ou par exemple legolang à Vaulx en Velin (https://miniworldlyon.com/harry-potter-lexpo-en-briques/)
-# Maquette blanche = qui sert à la projection. Elle peut être couplée à un projecteur 
-# Maquette virtuelle : elle n'est pas tangible. Peut être sera t'il possible de créer des blocs tangibles, mais ce n'est pas forcément le cas. 
+# Maquette expérimentales 
+(ex MURI ou maquette qui sert à faire des essais en soufflerie par exemple); il y a aussi l'ardèche en miniature ou par exemple legolang à Vaulx en Velin (https://miniworldlyon.com/harry-potter-lexpo-en-briques/)
+# Maquette blanche = 
+qui sert à la projection. Elle peut être couplée à un projecteur 
+# Maquette virtuelle : 
+Elle n'est pas tangible. Peut être sera t'il possible de créer des blocs tangibles, mais ce n'est pas forcément le cas. 
+
+# Hybridation : le lien entre ces trois types de maquettes.
 
 Ces trois dispositifs peuvent être complétés par des dispositifs complémentaires (TV, système d'interaction, ...)
 
