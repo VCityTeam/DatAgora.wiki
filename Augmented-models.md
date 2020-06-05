@@ -1,3 +1,12 @@
+Les entrées
+# Maquette expérimentales (ex MURI ou maquette qui sert à faire des essais en soufflerie par exemple); il y a aussi l'ardèche en miniature ou par exemple legolang à Vaulx en Velin (https://miniworldlyon.com/harry-potter-lexpo-en-briques/)
+# Maquette blanche = qui sert à la projection. Elle peut être couplée à un projecteur 
+# Maquette virtuelle : elle n'est pas tangible. Peut être sera t'il possible de créer des blocs tangibles, mais ce n'est pas forcément le cas. 
+
+Ces trois dispositifs peuvent être complétés par des dispositifs complémentaires (TV, système d'interaction, ...)
+
+La notion d'échelle est laissée comme variable libre. 
+
 ### CityScope
 The projects of [CityScope (MIT lab)](https://www.media.mit.edu/projects/cityscope/overview/) (dedicated to solving spatial design and urban planning challenges) usually follow a dual city representation framework that uses both 
    * a physical model of the city map, based on a regular grid decomposition, enabling the detection of various modules (representing building units possibly made in Lego blocks) that users can freely move around the city map
