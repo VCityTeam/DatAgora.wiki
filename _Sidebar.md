@@ -1,7 +1,10 @@
  - [[Main page|https://github.com/VCityTeam/DatAgora/wiki]]
  - [[DatAgora principle|https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle]]
  - [[Game mediation and public space|https://github.com/VCityTeam/DatAgora/wiki/Game-media-and-public-space]]
- - [[Three exemple of use case|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+ - [[Analysis of urban mobility flows|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+ - [[Search in documentary corpora|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+ - [[Observations of the exchanges|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+ - [[Our proposals |https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
 
-Software components
+Other links
  - [[UD-SV|https://github.com/MEPP-team/UD-SV]]
