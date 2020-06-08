@@ -1,2 +1,0 @@
-### HoloLens 2
-Hololens 2 is an helmet of immersive mixed reality developed by Microsoft. He is specialy use for professionals in there jobs. he utilizes mixed reality for site productivity by providing precise alignment of holographic data on the job site, enabling workers to review their models overlaid in the context of the physical environment.
