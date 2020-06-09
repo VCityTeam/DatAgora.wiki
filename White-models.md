@@ -1,5 +1,14 @@
 ## Introduction
 
+### Paperzoom
+The [Paperzoom](https://www.erasme.org/paper-zoom) project ([open sources](https://github.com/urbanlab/paperzoom)).
+this project aims to use a simple sheet of paper as a means of interface and wonders about the gestures that allow to navigate in the depth of information. Are these gestures simpler, more intuitive and natural than an interface
+tactile? Do they make it easier to find your way around a 3-dimensional map? One of the strong points of the project is
+publishing new cards: publish four images and you'll be able to will have new content. Jean-Pierre Berthet thus imagined
+on this basis of many different uses: a mode of Paperzoom, a historical map of Lyon allowing you to navigate through time, a game of discoveries hidden object
+
+**TECHNICAL APPARATUS** :
+A camera and an infrared light are placed next to it. of a projector over a white table. A white sheet is edged in black so that it is more easily recognized by the system. The software developed in Python under Linux provides image analysis and calculates the display. The contents are simply three images that correspond to three different zoom levels.
 ### Augmented reality Apple
 Apple has a large Ar platform, with hundreds of millions of AR-enabled devices, as well as thousands of AR apps one the App Store.
 
