@@ -1,4 +1,4 @@
-#DatAgora: A joint programme of Université de Lyon et Métropole de Lyon
+# DatAgora: A joint programme of Université de Lyon et Métropole de Lyon
 <p style="text-align:center;">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Grandlyon.png" alt="Home" width="200"/>
   
@@ -7,7 +7,7 @@
 
 
 
-*Work in progress... The content will be enhanced in the next weeks...*
+_Work in progress... The content will be enhanced in the next weeks..._
 
 ## Introduction
 Political, economic or social decision-making increasingly needs to be based on data while mobilizing an interdisciplinary approach. Data volume remains of course a challenge (big data) but the multi-source nature is also important in order to find the right set of data, associate it with existing ones and enrich it with modelling and learning adapted to a given field. This is a scientific, technical, organizational and human challenge. The complexity and diversity of the data also means that we need to reach an appropriate scale in terms of processing, display and collaboration capabilities around such data. In this way, initiatives have been already proposed in the past, internationally, but also in France, to create places dedicated to data and their representations. These are generally very large infrastructures (often over a million euros). 
