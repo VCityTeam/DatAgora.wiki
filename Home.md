@@ -1,11 +1,13 @@
 
 <p style="text-align:center;">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Grandlyon.png" alt="Home" width="200"/>
+  
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/>
 </p>
+* DatAgora: A joint programme of Université de Lyon et Métropole de Lyon *
 
 # DatAgora
-**Work in progress... The content will be enhanced in the next weeks...**
+*Work in progress... The content will be enhanced in the next weeks...*
 ## Introduction
 Political, economic or social decision-making increasingly needs to be based on data while mobilizing an interdisciplinary approach. Data volume remains of course a challenge (big data) but the multi-source nature is also important in order to find the right set of data, associate it with existing ones and enrich it with modelling and learning adapted to a given field. This is a scientific, technical, organizational and human challenge. The complexity and diversity of the data also means that we need to reach an appropriate scale in terms of processing, display and collaboration capabilities around such data. In this way, initiatives have been already proposed in the past, internationally, but also in France, to create places dedicated to data and their representations. These are generally very large infrastructures (often over a million euros). 
 In the approach proposed here, we seek to mobilize data in decision support processes, which require prior understanding and contextualization. We propose to create a new local meeting place around data. Contrary to the approaches proposed in CAVE (immersive environments), we choose to work on low-cost devices that can be easily duplicated on several area in Lyon and Saint Etienne. Three examples are presented below: a room equipped with different devices (such as the one set up in the [Amigo project](https://romain.vuillemot.net/) at Ecole Centrale de Lyon, France (top left)), a device for interaction between data, physical model and mediation-experimentation conducted by several laboratories of the [LabEx IMU](https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/), the Ecole Urbaine de Lyon and the metropolis of Lyon (DINSI- Erasme, (bottom left)) and the [PC CRITER](https://www.onlymoov.com/decouvrir/qui-sommes-nous/) of the metropolis of Lyon allowing to study the traffic in the metropolis. In the two devices presented in these illustrations, the objective is to give the possibility to mobilize the data and to propose different visualization modalities, the last example being more on a putting into operation of the data flows. It is also a question of observing and implementing new methods of data mediation. 
