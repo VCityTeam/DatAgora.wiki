@@ -1,10 +1,10 @@
-
+#DatAgora: A joint programme of Université de Lyon et Métropole de Lyon
 <p style="text-align:center;">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Grandlyon.png" alt="Home" width="200"/>
   
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/>
 </p>
-DatAgora: A joint programme of Université de Lyon et Métropole de Lyon
+
 
 
 *Work in progress... The content will be enhanced in the next weeks...*
