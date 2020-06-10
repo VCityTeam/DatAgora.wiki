@@ -4,7 +4,9 @@
   
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/>
 </p>
-*DatAgora: A joint programme of Université de Lyon et Métropole de Lyon*
+*** DatAgora: A joint programme of Université de Lyon et Métropole de Lyon ***
+
+
 # DatAgora
 *Work in progress... The content will be enhanced in the next weeks...*
 ## Introduction
