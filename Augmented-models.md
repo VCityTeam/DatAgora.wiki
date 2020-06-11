@@ -34,7 +34,7 @@ In order to optimize the development time, we would like to have a utility libra
 
 ### CESIR, Civil Security simulation tool
 
-CESIR offers 3 means of simulation : 
+[CESIR](https://www.valabre.com/prestations/cesir) offers 3 means of simulation : 
 * **SEGRIC** : Risk and Disaster Management Training Simulator - 2 complete simulation sets - 8000 m² with 24 to 32 actors simultaneously - with Aircraft / Land Boxes / Classrooms / Command Post / Anticipation Room / DIREX / Crisis Room / Boat
 
 * **SECOAS** : Emergency Air Operations Coordination Training Simulator - Set of 8 aircraft and helicopter simulation stations - 500m² of 22 actors simultaneously - with Cockpits / Planes / Helicopters / Classrooms / DIREX / Amphitheatre
