@@ -26,3 +26,7 @@ The [Andorra city model](https://www.media.mit.edu/projects/andorra-dynamic-urba
 
 Although the Andorra (physical) model is less interactive than the one of CityMatrix, its richness comes from the understanding of mobility patterns that it provides (out of raw data) as well as the possibilites offered by "what if" simulation scenarios.
 The Andorra model should be used as the principal target for the MAM-Erasme project to aim at.
+
+### Gadagne museum
+
+The [museum](http://tactilestudio.co/fr/gadagne/) show the evolution of the city Lyon with new technologies like the interactive model they got. This model is a collaboration with Anamnesia, who animate the model with video mapping. This video mapping can explain at the visitor the lore of the city or he can explore it with 100 spot proposed.
