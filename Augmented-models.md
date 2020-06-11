@@ -1,21 +1,3 @@
-Les entrées
-# Maquette expérimentales 
-(ex MURI ou maquette qui sert à faire des essais en soufflerie par exemple); il y a aussi l'ardèche en miniature ou par exemple legolang à Vaulx en Velin (https://miniworldlyon.com/harry-potter-lexpo-en-briques/)
-# Maquette blanche : il y a la maquette de l'architecte qui peut être en carton, en platre ou imprimée en 3D.
-
-Un début d'hybridation peut être de projeter des choses sur la maquette. Elle peut être couplée à un projecteur 
-# Maquette virtuelle : 
-Elle n'est pas tangible. Peut être sera t'il possible de créer des blocs tangibles, mais ce n'est pas forcément le cas. 
-
-# Hybridation : le lien entre ces trois types de maquettes.
-Mapping sur building (fête des lumières à Lyon).
-Ces trois dispositifs peuvent être complétés par des dispositifs complémentaires (TV, système d'interaction, ...)
-
-La notion d'échelle est laissée comme variable libre. 
-
-Se mettre d'accord sur une définition sur la notion de tangible. 
-Notion de retour de force/ haptique. 
-
 
 ### CityIO (CityScope)
 [CityIO](https://www.media.mit.edu/projects/cityio/overview/) is another [CityScope](https://www.media.mit.edu/projects/cityscope/overview/) experimental framework that stores its city data on a cloud computer and offers to access it through [AR (Augmented Reality)](https://en.wikipedia.org/wiki/Augmented_reality) mapped on top of a city physical model.
