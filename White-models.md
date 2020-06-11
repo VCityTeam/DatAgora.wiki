@@ -9,8 +9,9 @@ on this basis of many different uses: a mode of Paperzoom, a historical map of L
 
 **TECHNICAL APPARATUS** :
 A camera and an infrared light are placed next to it. of a projector over a white table. A white sheet is edged in black so that it is more easily recognized by the system. The software developed in Python under Linux provides image analysis and calculates the display. The contents are simply three images that correspond to three different zoom levels.
+
 ### Augmented reality Apple
-Apple has a large Ar platform, with hundreds of millions of AR-enabled devices, as well as thousands of AR apps one the App Store.
+Apple has a large Ar platform, with hundreds of millions of AR-enabled devices, as well as thousands of AR apps one the [App Store](https://www.apple.com/augmented-reality/).
 
 * Complete Anatomy
 This application give the possibility to visualize the human body in intricate detail to learn more about its every part. (Motion capture on Ipad Pro)
@@ -29,8 +30,8 @@ The classic hot lava game on Apple arcade. it turn your living room into lava-fi
 <p align="center">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/StateOfArt/hotLava.PNG" alt="Interactive model" width="250"/>
 </p>
+
 ### Interactive model with projection
-FIXME: provide a reference for this project !
 
 This "interactive-model" project requires an equipement similar to one used by CityScope projects that is a projector, a kinect captor (instead of camera) and a physical model. The physical model displayed in the following picture features a terrain with some buildings (and other types of construction). An interface allows the user to switch between different interaction modes respectively allowing:
   - to associate a color to a type of surface, 
