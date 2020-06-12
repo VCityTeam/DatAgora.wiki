@@ -3,9 +3,12 @@
 ***
 
 <p style="text-align:center;">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/>
+
+
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Grandlyon.png" alt="Home" width="200"/>
   
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/>
+
 </p>
 
 
