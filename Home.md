@@ -39,8 +39,8 @@ The partners of this project are
     * LIRIS, ICAR research labs
  * Métropole de Lyon
     * DIA/ DINSI
-     * Erasme Urban Lab
-     * Service data 
+     * [Erasme Urban Lab](https://www.erasme.org/-UrbanLab-)
+     * [Service data](https://met.grandlyon.com/data-grandlyon/) 
  * [Tuba](http://www.tuba-lyon.com/)
 
 
