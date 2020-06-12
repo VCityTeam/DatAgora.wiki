@@ -38,6 +38,7 @@ The partners of this project are
     * DIA/ DINSI
      * Erasme Urban Lab
      * Service data 
+ * [Tuba](http://www.tuba-lyon.com/)
 
 
 
