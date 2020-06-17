@@ -37,17 +37,12 @@ The partners of this project are
     * LabEx ASLAN
     * Labex IMU
     * LIRIS, ICAR research labs
- * Métropole de Lyon
-    * DIA/ DINSI
-     * [Erasme Urban Lab](https://www.erasme.org/-UrbanLab-)
-     * [Service data](https://met.grandlyon.com/data-grandlyon/) 
- * [Tuba](http://www.tuba-lyon.com/)
 
 ### Lyon University
 <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexASLAN.png" width="150" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexIMU.png" width="250" /> 
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="250" />
+  [<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexASLAN.png" width="150" />]()
+  [<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexIMU.png" width="250" /> ]()
+  [<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="250" />]()
 </p>
 
 ***
@@ -55,8 +50,8 @@ The partners of this project are
 ### Lyon Metropolis
 
 <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/DINSI.jpeg" width="250" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /> 
+  [<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/DINSI.jpeg" width="250" />](https://met.grandlyon.com/data-grandlyon/)
+  [<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" />](https://www.erasme.org/-UrbanLab-) 
 </p>
 
 ***
@@ -64,7 +59,7 @@ The partners of this project are
 ### Others
 
 <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Tuba.jpg" width="180" />
+  [<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Tuba.jpg" width="180" />](http://www.tuba-lyon.com/)
 </p>
 
 
