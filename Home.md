@@ -43,8 +43,29 @@ The partners of this project are
      * [Service data](https://met.grandlyon.com/data-grandlyon/) 
  * [Tuba](http://www.tuba-lyon.com/)
 
+### Lyon University
+<p float="left">
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexASLAN.png" width="150" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexIMU.png" width="250" /> 
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="250" />
+</p>
 
+***
 
+### Lyon Metropolis
+
+<p float="left">
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/DINSI.jpeg" width="250" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /> 
+</p>
+
+***
+
+### Others
+
+<p float="left">
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Tuba.jpg" width="200" />
+</p>
 
 
 
