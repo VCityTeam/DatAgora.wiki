@@ -64,7 +64,7 @@ The partners of this project are
 ### Others
 
 <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Tuba.jpg" width="200" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Tuba.jpg" width="180" />
 </p>
 
 
