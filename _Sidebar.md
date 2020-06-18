@@ -8,6 +8,7 @@ DatAgora
  - [[Observations of the human interactions|https://github.com/VCityTeam/DatAgora/wiki/Observations-of-the-exchanges]]
  - Representations of Physical phénomenon
  - [[Our proposals |https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+ - [[Our Team]]
 
 Other links
  - [[UD-SV|https://github.com/MEPP-team/UD-SV]]
