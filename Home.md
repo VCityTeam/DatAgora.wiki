@@ -33,10 +33,6 @@ The target audience is quite large. The aim is to allow students, researchers or
 
 ## Partners
 The partners of this project are 
- * Université de Lyon
-    * LabEx ASLAN
-    * Labex IMU
-    * LIRIS, ICAR research labs
 
 ### Lyon University
 <p float="left">
