@@ -7,5 +7,11 @@ Within the framework of datagora we archive all sensitive projects of interest f
 - [[Augmented Models|https://github.com/VCityTeam/DatAgora/wiki/Augmented-models]]
 - [[Hybridation|https://github.com/VCityTeam/DatAgora/wiki/Hybridation]]
  
+## Previous experimentations
+Several experimentation have been done around the MAM project : [[Mediation and Augmented Mock-up|https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/]]
 
+In the last two years, to workshops has been organized in collaboration with LabEx IMU, Erasme Urban Lab and Lyon Urban School). 
+- [[Workshop in 2019| https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/]]
+- [[ Workshop in 2020| https://imu.universite-lyon.fr/formation/retour-sur-latelier-usages-participatifs-et-maquette-augmentee/]]
 ## Stations presentation
+
