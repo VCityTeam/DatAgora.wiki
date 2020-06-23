@@ -11,7 +11,7 @@ Within the framework of datagora we archive all sensitive projects of interest f
 Several experimentation have been done around the MAM project : [[Mediation and Augmented Mock-up|https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/]]
 
 In the last two years, to workshops has been organized in collaboration with LabEx IMU, Erasme Urban Lab and Lyon Urban School). 
-- [[Workshop in 2019| https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/]]
+- [[Workshop in 2019| https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/]] : The objective of this workshop was to bring together students to reflect on the development of participatory use scenarios on public policy issues based on a 4D model (3D + Time) of open data visualization of territorial data of "Grand Lyon".
 - [[ Workshop in 2020| https://imu.universite-lyon.fr/formation/retour-sur-latelier-usages-participatifs-et-maquette-augmentee/]]
 ## Stations presentation
 
