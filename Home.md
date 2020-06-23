@@ -49,6 +49,7 @@ The partners of this project are
   <a href="https://met.grandlyon.com/data-grandlyon/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/DINSI.jpeg" width="250" /></a>
   <a href="https://www.erasme.org/-UrbanLab"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /></a>
 </p>
+
 [DatAgora Erasme](https://www.erasme.org/DatAgora)
 
 ***
