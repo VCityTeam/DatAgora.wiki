@@ -36,9 +36,9 @@ The partners of this project are
 
 ### Lyon University
 <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexASLAN.png" width="150" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexIMU.png" width="250" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="250" />
+   <a href="https://aslan.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexASLAN.png" width="150" /></a>
+  <a href="https://imu.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexIMU.png" width="250" /></a>
+  <a href="https://liris.cnrs.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="250" /></a>
 </p>
 
 ***
