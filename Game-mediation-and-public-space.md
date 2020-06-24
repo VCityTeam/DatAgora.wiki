@@ -1,5 +1,5 @@
 ## Introduction
-Within the framework of DatAgora we archive all sensitive projects of interest for the design of an augmented model. Each of these projects can bring new technologies or innovative concepts to help visualize and interact with city information. Using these and our own, we aim to build a modular set of code that can be accessed and used freely by anyone who wishes to use and display and manipulate urban data. These are categorized to facilitate the search for those that may be interested.
+Within the framework of DatAgora we archive all sensitive projects of interest for the design of an augmented model. Each of these projects can bring new technologies or innovative concepts to help visualize and interact with city information. Using these and our own, we aim to build a modular set of code that can be accessed and used freely by anyone who wishes to use and display and manipulate urban data. These are categorized to facilitate the search for those that may be interested in this project.
 
 ## State of the art projects
 - [[Experimental models|https://github.com/VCityTeam/DatAgora/wiki/Experimental-models]] : Model for physical experiments
