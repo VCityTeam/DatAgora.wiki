@@ -69,6 +69,3 @@ They have proposed a temporal investigation game in which the player(s) play as 
 
 They realized the different problems that their proposal raised: The aim was not to make people realise that transport around the confluence was not suitable, but rather to make them think about the benefits that future work could provide.
 
-
-
-
