@@ -20,7 +20,7 @@
 
 ***
 
-### Others
+### Collaborating Institutions
 
 <p float="left">
   <a href="http://www.tuba-lyon.com/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Tuba.jpg" width="180" /></a>
