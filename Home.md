@@ -3,10 +3,10 @@
 ***
 
 <p style="text-align:center;">
-<a href="https://aslan.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/></a>
+<a href="https://idexlyon.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/universite.png" alt="Home" width="200"/></a>
 
 
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Grandlyon.png" alt="Home" width="200"/>
+<a href="https://www.grandlyon.com/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Grandlyon.png" alt="Home" width="200"/></a>
   
 
 </p>
