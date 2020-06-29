@@ -3,9 +3,9 @@
 
 ### Lyon University
 <p float="left">
-   <a href="https://aslan.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexASLAN.png" width="150" /></a>
+   <a href="https://aslan.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Aslan.png" width="230" /></a>
   <a href="https://imu.universite-lyon.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/LabexIMU.png" width="250" /></a>
-  <a href="https://liris.cnrs.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="250" /></a>
+  <a href="https://liris.cnrs.fr/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/logo_liris.png" width="225" /></a>
 </p>
 
 ***
