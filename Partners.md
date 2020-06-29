@@ -17,7 +17,6 @@
   <a href="https://www.erasme.org/-UrbanLab"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /></a>
 </p>
 
-[DatAgora Erasme](https://www.erasme.org/DatAgora)
 
 ***
 
