@@ -37,3 +37,5 @@ Didier Chanfray’s intent: _« Technology its permanent evolution, new applicat
 * **Corentin GAUTIER** : Engineer Internship (May - Sep. 2020)
 
 * **Homère BOURGEOIS** : Engineer Internship (June - Nov. 2020)
+
+# Related Pages
