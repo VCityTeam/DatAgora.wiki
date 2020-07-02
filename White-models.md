@@ -1,5 +1,7 @@
 ## Introduction
 
+White models are the simplest representation of buildings and their environments in 3D. Every modeled thing is painted white, and transparent surfaces are left empty. These are widely used in architecture for example, to showcase what a new building would look like. As for us, they serve as a 3D canvas to display data and interact with in augmented reality.
+
 ### Paperzoom
 The [Paperzoom](https://www.erasme.org/paper-zoom) project ([open sources](https://github.com/urbanlab/paperzoom)).
 this project aims to use a simple sheet of paper as a means of interface and wonders about the gestures that allow to navigate in the depth of information. Are these gestures simpler, more intuitive and natural than an interface
