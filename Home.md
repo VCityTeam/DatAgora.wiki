@@ -29,7 +29,3 @@ The originality of the approaches is that the groups of researchers participatin
 
 The target audience is quite large. The aim is to allow students, researchers or teachers to mobilize the rooms to be users, experts or developers of new stations. The choice to deal with problems in a multidisciplinary way means that experts in SHS, SPI or Environmental Sciences can be called upon. The deployment of a room dedicated to the metropolis of Lyon (Urban Lab Erasme) or to companies is currently under consideration. The experiments carried out should also be used to raise the visibility of the site, as well as for scientific popularisation activities. For example, it would be possible to design animations such as "data and privacy", "data and mobility", "meeting interactions", etc., using the stations.
 
-## Others links
-
-[DatAgora Erasme](https://www.erasme.org/DatAgora)
-
