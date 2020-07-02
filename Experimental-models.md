@@ -1,5 +1,5 @@
 ## Introduction
-The experimental model is a model on which physical phenomena are applied in order to simulate a scenario visible in the world. For example, we can simulate flooding phenomena on a miniature village in order to observe if the water flow is correct. 
+The experimental model is a model on which physical phenomena are applied in order to simulate scenarios visible in the world. These experiments allow the collection of data, via sensors, which will be analyzed for scientific projects, urban planning...  For example, we can simulate flooding phenomena on a miniature village in order to observe if the water flow is correct.  
 
 
 ### Urban Model for Flood Risk Assessment (MURI)
