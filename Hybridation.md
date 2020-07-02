@@ -1,5 +1,7 @@
 ## Introduction
 
+Hybrid models are implementing elements of the other three types to a various extent. The point of hybridation is to combine their benefits to come up with a more thourough method to aquire, compile, display and interact with data in a single project. 
+
 ### CityScope
 The projects of [CityScope (MIT lab)](https://www.media.mit.edu/projects/cityscope/overview/) (dedicated to solving spatial design and urban planning challenges) usually follow a dual city representation framework that uses both 
    * a physical model of the city map, based on a regular grid decomposition, enabling the detection of various modules (representing building units possibly made in Lego blocks) that users can freely move around the city map
