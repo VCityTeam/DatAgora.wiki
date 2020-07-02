@@ -39,3 +39,5 @@ Didier Chanfray’s intent: _« Technology its permanent evolution, new applicat
 * **Homère BOURGEOIS** : Engineer Internship (June - Nov. 2020)
 
 # Related Pages
+
+[DatAgora Erasme](https://www.erasme.org/DatAgora)
