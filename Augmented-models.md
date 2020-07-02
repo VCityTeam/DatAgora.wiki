@@ -1,5 +1,5 @@
 ## Introduction
-TODO
+Augmented modeling uses augmented reality to display additional data on the physical model. This allows the user a better immersion but also to quickly visualize different types of data.
 
 ### CityIO (CityScope)
 [CityIO](https://www.media.mit.edu/projects/cityio/overview/) is another [CityScope](https://www.media.mit.edu/projects/cityscope/overview/) experimental framework that stores its city data on a cloud computer and offers to access it through [AR (Augmented Reality)](https://en.wikipedia.org/wiki/Augmented_reality) mapped on top of a city physical model.
