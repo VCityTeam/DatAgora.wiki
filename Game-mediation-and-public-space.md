@@ -17,4 +17,12 @@ In the last two years, to workshops has been organized in collaboration with Lab
 - [[ Workshop in 2020| https://imu.universite-lyon.fr/formation/retour-sur-latelier-usages-participatifs-et-maquette-augmentee/]] :  The objective was to reflect in a collaborative way on the way in which an architectural project (in this case, that of the Learning Center programmed on the Porte des Alpes Campus of the University Lumière Lyon 2 in Bron) fits into a territory, and to propose a concrete representation of this issue, a representation that had to be based on a model of the building and its enrichment: by territorial data sets, historical documents, etc. 
 
 ## Stations presentation
-
+- lego city counter
+- City block
+- City recognition : 
+Recognition of blue rectangles (Buildings) and transform it in 3D on Unity. This module processing images to recognize on a white paper, blue rectangles that will simulates building on a future model. This buildings are integrate in a 3D view and you can move around it.
+[Exemple of use case ](https://www.youtube.com/watch?v=AbVM-ZPWpCQ) <br>
+<p style="text-align:center;">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/CaptureMire.PNG" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/CaptureMire2.PNG" alt="Home" width="300"/>
+</p>
