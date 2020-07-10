@@ -3,7 +3,7 @@ Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon
 
 ## Problematic
 
-Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on a model setup to display and interact with various data concerning...
+Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on a model setup to mediate around Part-Dieu to be installed in September 2020. 
 
 ## Modules used
 
