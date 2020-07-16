@@ -3,7 +3,7 @@ The research can also take place in bibliometric corpora, as Sebastian Grauwin p
 
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Biblio.png" width="630" height="300" />
 
-Figure 2: Examples of visualizations related to bibliometrics.
+Examples of visualizations related to bibliometrics.
 
 The locks identified are : 
 * Data Qualification - Data Correction
