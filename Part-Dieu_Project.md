@@ -8,6 +8,7 @@ Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on 
 ## Modules used
 
  * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
+ * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
 
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
