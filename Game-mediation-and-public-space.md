@@ -22,7 +22,7 @@ In the last two years, to workshops has been organized in collaboration with Lab
 This module parse the urban data CityGML. It make the city in 3D on Unity so you can visualize it. The gml file is transform in object with all data needed for the creation of teh city in the Scene. Then a triangulation is make to build the city.<br>
 
 <p style="text-align:center;">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/CityBlock.PNG" alt="Home" width="300"/>
+<img src="" alt="Home" width="300"/>
 </p>
 
 [Source Code](https://github.com/VCityTeam/DatAgora)
