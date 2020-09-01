@@ -9,19 +9,20 @@ Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on 
  * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
  * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
  * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
- * [UD-VIZ]
+ * [UD-VIZ](http://rict2.liris.cnrs.fr/UD-Viz/UD-Viz-Core/examples/DemoFull/Demo.html)
 
 ## Features
-Data grand lyon 3rd arrondissement
+We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.com/jeux-de-donnees/maquette-3d-texturee-lyon-3e-arrondissement-metropole-lyon/info) of Lyon in GML file. Then with the module [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) we integrate this data in Unity to visualize it.
 
-nombre de lego
+**Total of lego used** : approx 2266
 
-dimension de la table
+**table size** : 1.20 m x 0.80 m
 
-position d'ud-viz : position 1844541.5125500986 5174923.301636847 1976.2021900179093<br>
+**Scale** : first test = 560m x 823m real space selected, build with 6 plates which corresponds to 96 x 64 lego picks
+
+**position of ud-viz to project** : position 1844541.5125500986 5174923.301636847 1976.2021900179093<br>
                     quaternion : 0 0 0 1
 
-Scale : first test = 560m x 823m - 96x64
 
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
