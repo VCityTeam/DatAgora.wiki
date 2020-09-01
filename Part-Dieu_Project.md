@@ -6,9 +6,22 @@ Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon
 Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on a model setup to mediate around Part-Dieu to be installed in September 2020. 
 
 ## Modules used
- * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML)
+ * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
  * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
  * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
+ * [UD-VIZ]
+
+## Features
+Data grand lyon 3rd arrondissement
+
+nombre de lego
+
+dimension de la table
+
+position d'ud-viz : position 1844541.5125500986 5174923.301636847 1976.2021900179093<br>
+                    quaternion : 0 0 0 1
+
+Scale : first test = 560m x 823m - 96x64
 
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
