@@ -25,9 +25,9 @@ Scale : first test = 560m x 823m - 96x64
 
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" alt="Home" width="500"/>
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model1.jpg" alt="Home" width="700"/>
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model2.jpg.jpg" alt="Home" width="500"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" alt="Home" width="700"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model1.jpg" alt="Home" width="500"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model2.jpg" alt="Home" width="500"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" alt="Home" width="500"/>
 
 _a sketch of a possible installation for the model_
