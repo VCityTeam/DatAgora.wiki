@@ -6,7 +6,7 @@ Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon
 Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on a model setup to mediate around Part-Dieu to be installed in September 2020. 
 
 ## Modules used
-
+ * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML)
  * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
  * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
 
