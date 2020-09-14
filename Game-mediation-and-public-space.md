@@ -17,7 +17,11 @@ In the last two years, to workshops has been organized in collaboration with Lab
 - [[ Workshop in 2020| https://imu.universite-lyon.fr/formation/retour-sur-latelier-usages-participatifs-et-maquette-augmentee/]] :  The objective was to reflect in a collaborative way on the way in which an architectural project (in this case, that of the Learning Center programmed on the Porte des Alpes Campus of the University Lumière Lyon 2 in Bron) fits into a territory, and to propose a concrete representation of this issue, a representation that had to be based on a model of the building and its enrichment: by territorial data sets, historical documents, etc. 
 - [Part-Dieu project](Part-Dieu_Project) : This project consists in the development of a 3D model of Part-Dieu, one of the most important area of Lyon, to interact with data regarding the revegetation of the city in order to mediate on the subject. To do so, several devices will also surround the model to help display, analyze and interact with urban data. We are closelly collaborating with [Erasme](https://www.erasme.org/) to carry out this project.
 ## Stations presentation
-### lego city counter
+### Lego analyzer
+This module uses Unity to provide a 3D model and building instructions for a voxel representation of a custom 3D object chosen by the user.
+ 
+[Source Code](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
+
 ### City block
 This module parse the urban data CityGML. It make the city in 3D on Unity so you can visualize it. The gml file is transform in object with all data needed for the creation of teh city in the Scene. Then a triangulation is make to build the city.<br>
 
