@@ -5,3 +5,8 @@ This tool aims to provide all the necessary functions to convert a 3D object int
 * Select the area you need.
 * Visualize the lego model appearance in the scene.
 * Export building instructions that suits your lego tiles.
+
+# Download & Instructions
+
+You can download this module [here](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter).
+You will find instructions to help you use the project and get results easily.
