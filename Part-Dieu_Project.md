@@ -37,3 +37,5 @@ We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.c
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" alt="Home" width="400"/>
 
 _a sketch of a possible installation for the model_
+
+## Partners
