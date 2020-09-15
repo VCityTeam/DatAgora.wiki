@@ -1,5 +1,5 @@
 ## Introduction
-Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon. It is the central transport node of the city, making it a crucial point of interest to a european scale. Furthermore, it is the most important financial district in France, outside of the capital. Considering Part-Dieu importance for the future development of Lyon and France, every aspect of it, every future change has to be carefully studied and planed to ensure that it's prosperity remains top notched.
+Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon. It is the central transport node of the city, making it a crucial point of interest to a european scale. Furthermore, it is the most important financial district in France, outside of the capital. Considering Part-Dieu importance for the future development of Lyon and France, every aspect of it, every future change has to be carefully studied and planed to ensure that it's prosperity remains top notched. <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" width="600">
 
 ## Problematic
 
@@ -19,6 +19,11 @@ Partenairing with also with [Erasme](https://www.erasme.org/), which help us to 
 ## Features
 We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.com/jeux-de-donnees/maquette-3d-texturee-lyon-3e-arrondissement-metropole-lyon/info) of Lyon in GML file. Then with the module [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) we integrate this data in Unity to visualize it.
 
+<p float="left">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model1.jpg" alt="Home" width="400"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model2.jpg" alt="Home" width="400"/>
+</p>
+
 **Total of lego used** : approx 2266
 
 **table size** : 1.20 m x 0.80 m
@@ -32,13 +37,12 @@ We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.c
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" alt="Home" width="600"/>
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model1.jpg" alt="Home" width="400"/>
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model2.jpg" alt="Home" width="400"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" alt="Home" width="400"/>
 
 _a sketch of a possible installation for the model_
 
 ## Partners
 <p float="left">
+  <a href="https://met.grandlyon.com/data-grandlyon/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/DINSI.jpeg" width="250" /></a>
   <a href="https://www.erasme.org/-UrbanLab"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /></a>
 </p>
