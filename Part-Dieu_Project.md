@@ -3,7 +3,7 @@ Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon
 
 ## Problematic
 
-The project is in collaboration with "Le Plan Canopé", which aims to plant + 300,000 trees by 2020 in the metropolis of Lyon.
+The project is in collaboration with ["Le Plan Canopé"](https://blogs.grandlyon.com/developpementdurable/en-actions/dispositifs-partenariaux/plan-canopee-larbre-au-service-du-climat-urbain/), which aims to plant + 300,000 trees by 2020 in the metropolis of Lyon.
 Our goal is to show the effects of vegetalization on the city to raise awareness among elected officials or citizens in the fight against heat islands for example. 
 
 Our problem is to know where to plant these trees so that they are the most effective and non-binding ?
