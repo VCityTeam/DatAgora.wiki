@@ -3,7 +3,12 @@ Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon
 
 ## Problematic
 
-Partenairing with [Erasme](https://www.erasme.org/), we have decided to work on a model setup to mediate around Part-Dieu to be installed in September 2020. 
+The project is in collaboration with "Le Plan Canopé", which aims to plant + 300,000 trees by 2020 in the metropolis of Lyon.
+Our goal is to show the effects of vegetalization on the city to raise awareness among elected officials or citizens in the fight against heat islands for example. 
+
+Our problem is to know where to plant these trees so that they are the most effective and non-binding ?
+
+Partenairing with also with [Erasme](https://www.erasme.org/), which help us to install a model as well as to collaborate with the Canopé plan to collect a maximum of Urban data that could be useful for a projection on the model and then visualize the parts of the city most suitable for the greening of Lyon.
 
 ## Modules used
  * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
