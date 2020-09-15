@@ -12,7 +12,7 @@ Partenairing with also with [Erasme](https://www.erasme.org/), which help us to 
 
 ## Modules used
  * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
- * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
+ * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter) : Help us to create the model in lego, with raycast that we throw on the 3r arrondissement CityGML and create a excel file wich is a simple matrix with the height on the coordinate x, y
  * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
  * [UD-VIZ](http://rict2.liris.cnrs.fr/UD-Viz/UD-Viz-Core/examples/DemoFull/Demo.html)
 
