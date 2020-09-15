@@ -39,3 +39,6 @@ We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.c
 _a sketch of a possible installation for the model_
 
 ## Partners
+<p float="left">
+  <a href="https://www.erasme.org/-UrbanLab"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /></a>
+</p>
