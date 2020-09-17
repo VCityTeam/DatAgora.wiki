@@ -29,6 +29,7 @@ During the first use of these modules we have prototyped different models by cha
 
 ### Tested scales
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" width="300">
+
 **Scale** : first test = 560m x 823m real space selected, build with 6 plates which corresponds to 96 x 64 lego picks<br>
 **Total of lego used** : approx 2266 <br>
 **table size** : 1.20 m x 0.80 m <br>
