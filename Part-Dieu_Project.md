@@ -42,7 +42,6 @@ During the first use of these modules we have prototyped different models by cha
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
 
 <p float="left">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" alt="Home" width="400"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/FristImage.png" alt="Home" width="300"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SndImage.png" alt="Home" width="300"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/TrdImage.png" alt="Home" width="300"/>
