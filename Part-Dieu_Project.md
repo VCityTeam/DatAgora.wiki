@@ -40,10 +40,16 @@ During the first use of these modules we have prototyped different models by cha
 
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
+
+<p float="left">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" alt="Home" width="400"/>
-
-<img src="blob:null/6330e809-f6d3-492a-b85e-18962059c6e9" alt="Home" width="400"/>
-
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/FristImage.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SndImage.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/TrdImage.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/FrthImage.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/FiveImage.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SixImage.png" alt="Home" width="300"/>
+</p>
 
 _a sketch of a possible installation for the model_
 
