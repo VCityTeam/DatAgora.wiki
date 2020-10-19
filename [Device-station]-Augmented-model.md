@@ -1,3 +1,13 @@
+Augmented model is a device projecting data on a model (usually geographic data) and allowing interactions with the model. 
+It's made of : 
+- a structure to attach the projection and capture elements
+- black wings to isolate the model 
+- projection element : a video projector
+- capture element : a camera
+- controllable lights
+- a table to put the model on
+- a computer linked to projection and capture elements
+
 ## Why use it ?  
 Augmented model can be used if it needed to project data on a model. 
 The model can be the model of a neighborhood, created with legos using the [lego analyzer module](https://github.com/VCityTeam/DatAgora/wiki/Lego_Analyzer_module).  
