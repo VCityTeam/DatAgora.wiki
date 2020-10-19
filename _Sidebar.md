@@ -8,7 +8,7 @@ DatAgora
  - [[Representations of Physical phénomenon]]
  - [[Proposed stations |https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
  - [[Partners|https://github.com/VCityTeam/DatAgora/wiki/Partners]]
- - [[Positions|https://github.com/VCityTeam/DatAgora/wiki/Positions]]
+ - [[Open positions|https://github.com/VCityTeam/DatAgora/wiki/Positions]]
 
 
 Other links
