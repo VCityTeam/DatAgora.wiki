@@ -8,6 +8,7 @@ Our focus is the use of a model that will serve as a tangible way to display and
 - [[White models|https://github.com/VCityTeam/DatAgora/wiki/White-models]] : Model combining physical model and projection
 - [[Augmented Models|https://github.com/VCityTeam/DatAgora/wiki/Augmented-models]] : Model coupling virtual visualization and augmented reality 
 - [[Hybridation|https://github.com/VCityTeam/DatAgora/wiki/Hybridation]] : Crossing of the three previous models 
+- [[Wide Screen|https://github.com/VCityTeam/DatAgora/wiki/WideScreen]] : Interaction with 2D Screen
  
 ## Previous experimentations
 Several experimentation have been done around the MAM project : [[Mediation and Augmented Mock-up|https://imu.universite-lyon.fr/workshop-usages-participatifs-et-maquette-augmentee/]]
