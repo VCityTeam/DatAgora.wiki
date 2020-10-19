@@ -6,8 +6,10 @@ DatAgora
  - [[Search in documentary corpora|https://github.com/VCityTeam/DatAgora/wiki/Search-in-documentary-corpora]]
  - [[Observations of the human interactions|https://github.com/VCityTeam/DatAgora/wiki/Observations-of-the-exchanges]]
  - [[Representations of Physical phénomenon]]
- - [[Our proposals |https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+ - [[Proposed stations |https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
  - [[Partners|https://github.com/VCityTeam/DatAgora/wiki/Partners]]
+ - [[Positions|https://github.com/VCityTeam/DatAgora/wiki/Positions]]
+
 
 Other links
  - [[UD-SV|https://github.com/MEPP-team/UD-SV]]
