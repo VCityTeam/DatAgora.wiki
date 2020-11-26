@@ -21,7 +21,7 @@ In the approach proposed here, we mobilize data in decision support processes, w
 
 
 ### Objective
-<img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Home.png" width="500">
+<img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Home.png" width="350">
  The objective is to give the possibility to mobilize the data and to propose different visualization modalities. It is also a question of observing and implementing new methods of data mediation, or observation of this mediation. Then it is necessary to provide new (numerical) tools to help in these mediations processes. 
 The originality of the approaches is that the groups of researchers participating in the network come from several disciplines, allowing a cross-fertilization of scientific expertise around the same device. They also provide new means of data mediation with experiments based initially on research work (modelling, visualisation, mediation, data sciences, etc.). By making these experiments available in a physical location, they have made it possible to bring together experts (in mobility, for example) and to have them exchange ideas on proposed scenarios, while making the preliminary technical considerations transparent.
 
