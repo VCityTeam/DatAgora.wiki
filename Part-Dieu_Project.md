@@ -12,10 +12,15 @@ Our problem is to know where to plant these trees so that they are the most effe
 Partenairing with also with [Erasme](https://www.erasme.org/), which help us to install a model as well as to collaborate with the Canopé plan to collect a maximum of Urban data that could be useful for a projection on the model and then visualize the parts of the city most suitable for the greening of Lyon.
 
 ## Modules used
- * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
- * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter) : Help us to create the model in lego, with raycast that we throw on the 3r arrondissement CityGML and create a excel file wich is a simple matrix with the height on the coordinate x, y
- * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
- * [UD-VIZ](http://rict2.liris.cnrs.fr/UD-Viz/UD-Viz-Core/examples/DemoFull/Demo.html)
+ * Already in use
+   * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
+   * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter) : Help us to create the model in lego, with raycast that we throw on the 3r arrondissement CityGML and create a excel file wich is a simple matrix with the height on the coordinate x, y
+   * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
+   * [UD-VIZ](http://rict2.liris.cnrs.fr/UD-Viz/UD-Viz-Core/examples/DemoFull/Demo.html)
+* In process
+  * Providing a tangible table (to facilitate the interaction between stakeholder and help possible decisions)
+  * Providing necessary data crossing and geoprocess to uderstand the possible place of vegetation in public and private space)
+  * Studying possible use of gamification in the topic of vegetation and urban spaces.
 
 ## Features
 We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.com/jeux-de-donnees/maquette-3d-texturee-lyon-3e-arrondissement-metropole-lyon/info) of Lyon in GML file. Then with the module [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) we integrate this data in Unity to visualize it.
