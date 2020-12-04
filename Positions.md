@@ -25,7 +25,7 @@ Domaine : traitement d'image et de vidéo
 
 Missions : 
    * Capter des éléments sur la maquette de couleurs ou formes spécifiques afin de proposer des éléments d'interactions avec. 
-Par exemple : capter la présence d'un légo et avoir la possibilité de mettre à jour une base de d'information (coordonnées, orientations etc...). 
+Par exemple : capter la présence d'un légo et avoir la possibilité de mettre à jour une base d'information (coordonnées, orientations etc...). 
    * Possibilité de construire des dashboard qui pourront relater des légo (en fonction du nombre et de leur couleur).
    * Interaction avec le geste: capter des mouvements d'un utilisateur sous la caméra afin de lancer des actions (ex : modification des données affichées).
 
