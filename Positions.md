@@ -46,15 +46,17 @@ Ref : [legonizer](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-co
 Contexte : interaction multi-acteurs/ multi-joueurs sur des scènes 3D distribuées
 Domaine : réseau, jeux vidéo
 
-Aujourd'hui, nous disposons de différentes maquettes de Part Dieu : La première est en légo et il est possible de projeter des données dessus. La deuxième est dans un environnement web et est développé en WebGL. La troisième est développée en Unity. L'objectif est de mettre en place un dispositif permettant de relier ces trois maquettes. Les utilisateurs pourront interagir chacun de son coté avec la maquette virtuel. En fonction des changement effectués sur la partie web, cela alimentera dynamiquement la maquette tangible avec la projection effectué sur celle-ci. 
+Aujourd'hui, nous disposons de différentes maquettes de Part Dieu : La première est en légo et il est possible de projeter des données dessus. La deuxième est dans un environnement web et est développé en WebGL. La troisième est développée en Unity. L'objectif est de mettre en place un dispositif permettant de relier ces trois maquettes. Les utilisateurs pourront interagir chacun de leur coté avec les maquettes. En fonction des changement effectués sur la partie web ou Unity, cela alimentera par exemple dynamiquement la maquette tangible avec la projection effectuée sur celle-ci. 
 
 4. **La ville en Minecraft** :
-Partir des données XML de la ville 3D Lyon que nous pouvons retrouver sur [Data Grand Lyon](https://data.grandlyon.com/jeux-de-donnees/arbres-alignement-metropole-lyon/telechargements) les étudiants devront créer une map Minecraft à l'aide de ces données. Une fois la voxelisation de la ville de Lyon effectué, il faudra ajouter des éléments de gamification en lien avec la végétalisation. C'est à dire trouver la meilleur façon afin de végétaliser la ville de Lyon en trouvant les zones les plus adaptées pour ce projet.
+Contexte : Représenter la ville dans des moteurs de jeux
+Domaine : Jeux vidéo, gestion de données
+A partir des données XML de la ville 3D Lyon que nous pouvons retrouver sur [Data Grand Lyon](https://data.grandlyon.com/) les étudiants devront créer une map Minecraft à l'aide de ces données. L'objectif est de pouvoir représenter, grâce à ces données des mondes de grande dimension.
 
 
 5. **Environnement cartographique 3D** :
-Lien Cartographie - Maquette 3D en WEBGL
-Enrichissement de la maquette 3D Web avec des données 2D cartographique
+Contexte : Enrichissement de données 3D à l'aide de données 2D. Lien Cartographie - Maquette 3D en WEBGL
+Domaine : 3D, modélisation géométrique, développement Webn WebGL
 Développement d'un lien entre données 3D de la ville et données vectorielles
    * mapping de données 2D vectorielles sur la carte 3D
    * mise en 3D d'éléments de cartographie (ex: mettre une épaisseur, voire une texture, ...) sur les éléments (ex: route)
