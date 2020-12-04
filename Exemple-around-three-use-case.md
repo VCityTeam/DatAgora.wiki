@@ -23,7 +23,7 @@ Recognition of blue rectangles (Buildings) and transform it in 3D on Unity. This
 
 [Source code](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
 
-### [Urban Data Viewer](Urban_Data_Viewer_Module) : 
+### [Data Viewer](Urban_Data_Viewer_Module) : 
 A web tool to visualize and interact with custom data layers.
 [Learn more](https://github.com/VCityTeam/DatAgora/wiki/Urban_Data_Viewer_Module)
 <p style="text-align:center;">
