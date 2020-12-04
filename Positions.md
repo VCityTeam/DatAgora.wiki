@@ -1,12 +1,15 @@
-#  Ingenier position in the DatAgora Project
+#  Open position of Engineer in the DatAgora Project
   * Political, economic or social decision-making must increasingly be based on data while mobilizing an interdisciplinary approach. While the volume of data remains a challenge (large data sets), the multi-source nature is also important in finding the right data set, combining it with existing data and enriching it with domain-specific modeling and learning. The DatAgora project aims here at experimenting new modalities of interaction, understanding and decision support around data. This project is led by researchers from the University of Lyon (LabEx Aslan, LabEx IMU, Laboratoires ICAR, LIRIS, ...) in strong partnership with the metropolis of Lyon (Erasme Urban Lab, Data Service, business services, ...).
   * [[link (in french)|https://github.com/VCityTeam/DatAgora/blob/master/Pictures/UCBL_DatAgora_Profil_IGE_v4.pdf]]
 
-# Student projects
+# Student projects (in French, but internship are also possible (French or English spoken)
+
+## Contact
+Contact : Gilles Gesquière, Corentin Gautier (gilles.gesquiere@liris.cnrs.fr, corentin.gautier@liris.cnrs.fr)
+Laboratoire : LIRIS CNRS UMR 5205, campus de la Doua, Bâtiment Nautibus
 
 ## Contexte
-
-DatAgora est un projet financé par l’IDEX dans le cadre de l’appel à projet "IA et donnée". Ici, nous mobilisons les données dans des processus d’aide à ladécision, qui nécessitent une compréhension et une contextualisation préalables. A court terme,nous voulons créer un nouveau lieu de rencontre local autour des données. De plus nous choisis-sons de travailler sur des dispositifs peu coûteux qui peuvent être facilement dupliqués en plusieurs endroits, et installés rapidement de manière simple. Tout ceci, combiné à une pratique de documentation en continu, a conduit à la création d’un site web dédié regroupant toutes les informations quiont pu être produites dans le cadre du projet DatAgora.
+DatAgora est un projet financé par l’IDEX dans le cadre de l’appel à projet "IA et donnée". Ici, nous mobilisons les données dans des processus d’aide à ladécision, qui nécessitent une compréhension et une contextualisation préalables. A court terme, nous voulons créer un nouveau lieu de rencontre local autour des données. De plus nous choisis-sons de travailler sur des dispositifs peu coûteux qui peuvent être facilement dupliqués en plusieurs endroits, et installés rapidement de manière simple. Tout ceci, combiné à une pratique de documentation en continu, a conduit à la création d’un site web dédié regroupant toutes les informations quiont pu être produites dans le cadre du projet DatAgora.
 
 <p float="left">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model1.jpg" alt="Home" width="400"/>
