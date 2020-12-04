@@ -3,7 +3,9 @@
 This module uses Unity to provide a 3D model and building instructions for a voxel representation of a custom 3D object chosen by the user.
 
 [Learn more](https://github.com/VCityTeam/DatAgora/wiki/Legonizer_module)
-
+<p style="text-align:center;">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/legonizer.png" alt="Home" width="500"/>
+</p>
 [Source Code](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
 
 ### City block
@@ -24,7 +26,7 @@ Recognition of blue rectangles (Buildings) and transform it in 3D on Unity. This
 [Learn more](https://github.com/VCityTeam/DatAgora/wiki/Mire_module)
 
 <p style="text-align:center;">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/CaptureMire2.PNG" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/CaptureMire2.PNG" alt="Home" width="500"/>
 </p>
 
 [Source code](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
@@ -35,5 +37,5 @@ A web tool to visualize and interact with custom data layers.
 [Learn more](https://github.com/VCityTeam/DatAgora/wiki/Data_Viewer_Module)
 
 <p style="text-align:center;">
-<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/UD-Viz_vue.png" alt="Home" width="300"/>
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/UD-Viz_vue.png" alt="Home" width="500"/>
 </p>
