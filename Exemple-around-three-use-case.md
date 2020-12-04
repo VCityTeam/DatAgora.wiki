@@ -1,5 +1,5 @@
 ## Stations presentation
-### Lego analyzer
+### Legnizer
 This module uses Unity to provide a 3D model and building instructions for a voxel representation of a custom 3D object chosen by the user.
  
 [Source Code](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
