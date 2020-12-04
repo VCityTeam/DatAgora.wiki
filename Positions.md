@@ -24,11 +24,10 @@ Contexte : Maquette Légo de la ville de Lyon, avec une caméra placé en amont 
 Domaine : traitement d'image et de vidéo
 
 Missions : 
-   > * Capter des éléments sur la maquette de couleurs ou formes spécifiques afin de proposer des éléments d'interactions avec. 
+   * Capter des éléments sur la maquette de couleurs ou formes spécifiques afin de proposer des éléments d'interactions avec. 
 Par exemple : capter la présence d'un légo et avoir la possibilité de mettre à jour une base de d'information (coordonnées, orientations etc...). 
-   > * Possibilité de construire des dashboard qui pourront relater des légo (en fonction du nombre et de leur couleur).
-
-   > * Interaction avec le geste: capter des mouvements d'un utilisateur sous la caméra afin de lancer des actions (ex : modification des données affichées).
+   * Possibilité de construire des dashboard qui pourront relater des légo (en fonction du nombre et de leur couleur).
+   * Interaction avec le geste: capter des mouvements d'un utilisateur sous la caméra afin de lancer des actions (ex : modification des données affichées).
 
 Si les étudiants ont assez de temps : capter le nombres de personnes autour de la maquette (humains) afin d'étudier leur posture (qui est face à qui , éventuellement qui regarde quoi). Il y a donc la possibilité d'utiliser pour ce point plusieurs caméras. Ce dispositif permettrait d'enregistrer tout les échanges qu'il peut y avoir autour de cette maquette afin d'avoir une trace des discussions.
 
