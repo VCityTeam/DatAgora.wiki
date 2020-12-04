@@ -11,7 +11,7 @@ DatAgora
 
  - [[Our proposals / Nos propositions|https://github.com/VCityTeam/DatAgora/wiki/Our-proposals]]
    - [[Our projects / Nos projets|https://github.com/VCityTeam/DatAgora/wiki/Our-projects]]
-   - [[Proposed stations / Stations proposées|https://github.com/VCityTeam/DatAgora/wiki/Exemple-around-three-use-case]]
+   - [[Proposed stations / Stations proposées|https://github.com/VCityTeam/DatAgora/wiki/Proposed-stations]]
    - [[Our methodology / Notre méthodologie|https://github.com/VCityTeam/DatAgora/wiki/Our-methodology]]
 
  - [[About us / Qui sommes nous?|https://github.com/VCityTeam/DatAgora/wiki/About-us]]
