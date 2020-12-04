@@ -1,5 +1,5 @@
 ## Stations presentation
-### Legnizer
+### Legonizer
 This module uses Unity to provide a 3D model and building instructions for a voxel representation of a custom 3D object chosen by the user.
  
 [Source Code](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter)
@@ -22,4 +22,10 @@ Recognition of blue rectangles (Buildings) and transform it in 3D on Unity. This
 </p>
 
 [Source code](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
-* [Urban Data Viewer](Urban_Data_Viewer_Module) : visualize, analyze and interact with urban data.
+
+### [Urban Data Viewer](Urban_Data_Viewer_Module) : 
+A web tool to visualize and interact with custom data layers.
+[Learn more](https://github.com/VCityTeam/DatAgora/wiki/Urban_Data_Viewer_Module)
+<p style="text-align:center;">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc/UD-Viz_vue.png" alt="Home" width="300"/>
+</p>
