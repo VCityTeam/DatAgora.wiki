@@ -13,7 +13,7 @@ DatAgora
    - [[Our projects / Nos projets|https://github.com/VCityTeam/DatAgora/wiki/Our-projects]]
    - [[Proposed stations / Stations proposées|https://github.com/VCityTeam/DatAgora/wiki/Proposed-stations]]
    - [[Our methodology / Notre méthodologie|https://github.com/VCityTeam/DatAgora/wiki/Our-methodology]]
-   - [[Our devices / Nos dispositifs| https://github.com/VCityTeam/DatAgora/wiki/Our-devices]]
+   - [[Proposed devices / Dispositifs proposés| https://github.com/VCityTeam/DatAgora/wiki/Proposed-devices]]
 
  - [[About us / Qui sommes nous?|https://github.com/VCityTeam/DatAgora/wiki/About-us]]
  - [[Partners / Partenaires|https://github.com/VCityTeam/DatAgora/wiki/Partners]]
