@@ -4,6 +4,7 @@
    * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter) : Help us to create the model in lego, with raycast that we throw on the 3r arrondissement CityGML and create a excel file wich is a simple matrix with the height on the coordinate x, y
    * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
    * [UD-VIZ](http://rict2.liris.cnrs.fr/UD-Viz/UD-Viz-Core/examples/DemoFull/Demo.html)
+   * tangible table
 * In process
   * Providing a tangible table (to facilitate the interaction between stakeholder and help possible decisions)
   * Providing necessary data crossing and geoprocess to uderstand the possible place of vegetation in public and private space)
