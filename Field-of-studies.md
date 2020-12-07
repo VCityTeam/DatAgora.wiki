@@ -2,7 +2,8 @@
 
 
 # French part
-Intro sur champs d'études,
+
+Des approches complémentaires qui nous conduisent à nous intéresser à des champs d’étude variés.
 
 * [Game mediation and public space](https://github.com/VCityTeam/DatAgora/wiki/Game-mediation-and-public-space) : Archive of all sensitive projects of interest for the design of an augmented model. Each of these projects can bring new technologies or innovative concepts to help visualise and interact with city information.
 * [Analysis of urban mobility flows](https://github.com/VCityTeam/DatAgora/wiki/Analysis-of-urban-mobility-flows) : 
