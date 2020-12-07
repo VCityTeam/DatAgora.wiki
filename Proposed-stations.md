@@ -11,7 +11,7 @@ The technical device is made up of several elements, starting with the table in 
 * light projectors
 
 
-Collaboration with Didier Chanfray (LabEx IMU)
+Collaboration with Didier Chanfray ([LabEx IMU](https://imu.universite-lyon.fr/))
 
 
 ### Legonizer
