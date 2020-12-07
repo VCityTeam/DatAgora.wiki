@@ -24,12 +24,12 @@ During the first use of these modules we have prototyped different models by cha
 
 ### Tested scales
 
-[Test 1](Test_1_vegetalisation project)
+[Test 1](Test_1_vegetalisation_project)
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" width="200">
 
 
 
-[Test 2](Test 1 vegetalisation project)
+[Test 2](Test_2_vegetalisation_project)
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SansProjection.jpg" width="200">
 **Param legolizer** : Scale 5 , Height : 100 <br>
 **Scale** : 590 m x 485 m real space selected, build with 12 plates which corresponds to 128 x 96 lego picks<br>
