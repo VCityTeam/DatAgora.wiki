@@ -24,17 +24,12 @@ During the first use of these modules we have prototyped different models by cha
 
 ### Tested scales
 
-**[Test 1](Test 1 vegetalisation project)**
+[Test 1](Test 1 vegetalisation project)
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" width="200">
-**Param legolizer** : Scale 10 , Height : 70
-**Scale** : first test = 560m x 823m real space selected, build with 6 plates which corresponds to 96 x 64 lego picks<br>
-**Total of lego used** : approx 2266 <br>
-**table size** : 1.20 m x 0.80 m <br>
-**position of ud-viz to project** : position 1844541.5125500986 5174923.301636847 1976.2021900179093<br>
-                    quaternion : 0 0 0 1<br>
 
 
-**[Test 2](Test 1 vegetalisation project)**
+
+[Test 2](Test 1 vegetalisation project)
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SansProjection.jpg" width="200">
 **Param legolizer** : Scale 5 , Height : 100 <br>
 **Scale** : 590 m x 485 m real space selected, build with 12 plates which corresponds to 128 x 96 lego picks<br>
