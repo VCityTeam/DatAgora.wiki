@@ -1,5 +1,5 @@
 ## Introduction
- <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" width="500">
+ 
 Part-Dieu is a central neighbourhood in the cultural and economical life of Lyon. It is the central transport node of the city, making it a crucial point of interest to a european scale. Furthermore, it is the most important financial district in France, outside of the capital. Considering Part-Dieu importance for the future development of Lyon and France, every aspect of it, every future change has to be carefully studied and planed to ensure that it's prosperity remains top notched.
 
 ## Problematic
@@ -55,6 +55,7 @@ During the first use of these modules we have prototyped different models by cha
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
 
 <p float="left">
+<img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" width="500">
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/FristImage.png" alt="Home" width="350"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SndImage.png" alt="Home" width="350"/>
 <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/TrdImage.png" alt="Home" width="350"/>
