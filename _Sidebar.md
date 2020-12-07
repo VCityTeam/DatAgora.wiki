@@ -18,7 +18,3 @@ DatAgora
  - [[Partners / Partenaires|https://github.com/VCityTeam/DatAgora/wiki/Partners]]
  - [[Contact|https://github.com/VCityTeam/DatAgora/wiki/Contact]]
  - [[Open positions / Postes à pourvoir|https://github.com/VCityTeam/DatAgora/wiki/Positions]]
-
-
-Other links
- - [[UD-SV|https://github.com/MEPP-team/UD-SV]]
