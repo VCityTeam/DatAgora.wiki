@@ -9,6 +9,8 @@ The technical device is made up of several elements, starting with the table in 
 * a display screen
 * a control screen
 * light projectors
+
+
 Collaboration with Didier Chanfray (LabEx IMU)
 
 
