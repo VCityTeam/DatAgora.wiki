@@ -24,14 +24,12 @@ During the first use of these modules we have prototyped different models by cha
 
 ### Tested scales
 
+<p float="left">
 [Test 1](Test_1_vegetalisation_project)
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" width="200">
-
-
-
 [Test 2](Test_2_vegetalisation_project)
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SansProjection.jpg" width="200">
-
+</p>
 
 ## Illustrations
 [Illustrations sources](https://github.com/VCityTeam/DatAgora/blob/master/Docs/Mockup_Part%20Dieu.pdf)<br>
