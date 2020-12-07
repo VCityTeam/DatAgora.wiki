@@ -18,14 +18,9 @@ Une salle Totem, lieu d'expérimentation et de collecte d'œuvres, sera mise en 
 
 Des salles sont déjà en cours d'expérimentation. Nous pouvons par exemple citer la salle [Amigo](https://github.com/VCityTeam/DatAgora/wiki/Amigo_platform), la [salle Aslan à l'ENS pour le projet DatAgora](https://aslan.universite-lyon.fr/) et une [salle à la métropole](https://github.com/VCityTeam/DatAgora/wiki/Vegetalization-Project) au sein du laboratoire des Usages [Erasme Urban Lab](https://www.erasme.org/#erasme) . Un [dispositif nomade](http://www.auvergne-rhone-alpesolidaires.org/formation/formation-la-mediation-nomade-lyon-69) est en cours de conception en collaboration avec la métropole de Lyon et devrait être disponible au premier semestre 2021 .
 
-
 ### Concevoir et répliquer
 Au delà de la réplication possible des salles, il est aussi important de proposer des composants logiciels réutilisables. En ce sens, nous mettons en place des briques / composants (généralement du matériel ou des logiciels) que nous appelons ici "stations". Par exemple, une station peut être utilisée pour mettre en place un mur d'écran, pour capturer les échanges entre les intervenants ou pour préparer les données à utiliser (des exemples plus spécifiques sont donnés dans d'autres sections). Il est ainsi possible de mobiliser une ou plusieurs stations dans le cadre d'une expérience. Les salles peuvent également mobiliser des stations de base permettant la mise en réseau de plusieurs sites, comme il serait possible de le faire via des systèmes de vidéoconférence.
 
 ### De l'idée au projet
-Identification de projets
-Accompagnement de ces projet par une approche innovante mêlant expertise métier et recherche
-Suivi des projets.
--> collaboration avec le grand Lyon
-(ref)
+Des sollicitations interne à l'Université et externe démontrent le besoin d'un centre d'expertise forte autour de la donnée. Il est nécessaire de pouvoir accompagner ces projets par une approche innovante mêlant expertise métier et recherche. Ce suivi se met actuellement en place en collaboration avec la métropole de Lyon. Il s'agit d'aller de la détection de projets, jusqu'à la réalisation de preuves de concepts innovantes. Un volet formation est aussi à mettre en place afin d'aider les utilisateurs à mieux mobiliser les données dont ils ont besoin dans le cadre de leur projets. 
 
