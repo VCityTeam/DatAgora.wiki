@@ -4,7 +4,7 @@ If you want to reach us to provide feedbacks on our website or one  of our propo
 
 ## E-mail : 
 
-mail@email.com
+gilles.gesquiere (at) universite-lyon.fr
 
 ## Phone : 
 
