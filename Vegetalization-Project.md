@@ -17,4 +17,4 @@ Partenairing with also with [Erasme](https://www.erasme.org/), which help us to 
   <a href="https://www.erasme.org/-UrbanLab"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /></a>
 </p>
 
-[Technical details](technical_details)
+## [Technical details](technical_details)
