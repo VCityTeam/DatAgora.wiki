@@ -1,6 +1,15 @@
 ## Stations presentation
 
 ### Technical station
+<img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/erasme-imu.png" width="700">
+
+The technical device is made up of several elements, starting with the table in its centre on which the model is placed. It is surrounded by an iron frame to which the various elements are attached to enrich its use: 
+* a video projector
+* a camera
+* a display screen
+* a control screen
+* light projectors
+Collaboration with Didier Chanfray (LabEx IMU)
 
 
 ### Legonizer
