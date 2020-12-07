@@ -10,9 +10,9 @@ Our goal is to show the effects of vegetalization on the city to raise awareness
 Our problem is to know where to plant these trees so that they are the most effective and non-binding ? During the last semester of 2020, we have collected a maximum of Urban data that could be useful for processing and visualizing the parts of the city most suitable for the greening of métropole de Lyon even if the first step is to focus on the Part Dieu area.
 
 ## Partners
-<p float="left">
-  <a href="https://met.grandlyon.com/data-grandlyon/"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/DINSI.jpeg" width="250" /></a>
-  <a href="https://www.erasme.org/-UrbanLab"><img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Partners/Eramse.jpg" width="200" /></a>
-</p>
+ * Erasme Urban Lab, Métropole de Lyon
+ * Service donnée Métropole de Lyon 
+ * Service Arbres et paysages de la métropole de Lyon
+ * Laboratoire Liris de L'université de Lyon
 
 ## [Technical details](technical_details)
