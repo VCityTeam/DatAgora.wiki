@@ -16,7 +16,7 @@ Cette proposition est en analogie avec le fonctionnement des FABLABs. L'objectif
 
 Une salle Totem, lieu d'expérimentation et de collecte d'œuvres, sera mise en place ; elle permettra une visibilité permanente du système dans le temps. Les autres salles qui seront équipées pourront recevoir des équipements qui pourront être déplacés si, par exemple, il y a un besoin d'expérimentation dans un autre lieu ou pour un événement temporaire (prenez par exemple un festival comme [Pop Sciences](https://popsciences.universite-lyon.fr/le-festival/)). Les salles peuvent être réservées et utilisées par des étudiants, des chercheurs ou pour des spectacles destinés au grand public.
 
-Des salles sont déjà en cours d'expérimentation. Nous pouvons par exemple citer la salle Amigo (ref), la salle Aslan (ref) et une salle à la métropole au sein du laboratoire des Usages (Erasme Urban Lab) (Ref). Un dispositif nomade est en cours de conception en collaboration avec la métropole de Lyon et devrait être disponible au premier semestre 2021 (ref).
+Des salles sont déjà en cours d'expérimentation. Nous pouvons par exemple citer la salle [Amigo](https://github.com/VCityTeam/DatAgora/wiki/Amigo_platform), la [salle Aslan à l'ENS pour le projet DatAgora](https://aslan.universite-lyon.fr/) et une [salle à la métropole](https://github.com/VCityTeam/DatAgora/wiki/Vegetalization-Project) au sein du laboratoire des Usages [Erasme Urban Lab](https://www.erasme.org/#erasme) . Un [dispositif nomade](http://www.auvergne-rhone-alpesolidaires.org/formation/formation-la-mediation-nomade-lyon-69) est en cours de conception en collaboration avec la métropole de Lyon et devrait être disponible au premier semestre 2021 .
 
 
 ### Concevoir et répliquer
