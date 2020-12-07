@@ -23,7 +23,8 @@ We downloaded the open data of the [3rd arrondissement](https://data.grandlyon.c
 During the first use of these modules we have prototyped different models by changing the scale of the city legolizer to find the best compromise between the available space and the level of detail of the lego model to recognize the neighborhood and then be able to place green legos to simulate trees and be recognizable by the camera for the "recognition" module.
 
 ### Tested scales
-**Test 1**
+
+**[Test 1](Test 1 vegetalisation project)**
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/Model3.jpg" width="200">
 **Param legolizer** : Scale 10 , Height : 70
 **Scale** : first test = 560m x 823m real space selected, build with 6 plates which corresponds to 96 x 64 lego picks<br>
@@ -33,7 +34,7 @@ During the first use of these modules we have prototyped different models by cha
                     quaternion : 0 0 0 1<br>
 
 
-**Test 2**
+**[Test 2](Test 1 vegetalisation project)**
  <img align="right" src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/PartDieuModel/SansProjection.jpg" width="200">
 **Param legolizer** : Scale 5 , Height : 100 <br>
 **Scale** : 590 m x 485 m real space selected, build with 12 plates which corresponds to 128 x 96 lego picks<br>
