@@ -45,5 +45,4 @@ L'originalité des approches est que les groupes de chercheurs participant au r�
 ### Cible
 Le public cible est assez large. L'objectif est de permettre aux étudiants, aux chercheurs ou aux enseignants de mobiliser les salles pour être des utilisateurs, des experts ou des développeurs de nouvelles stations. Le choix de traiter les problèmes de manière multidisciplinaire permet de faire appel à des experts en SHS, SPI ou en sciences de l'environnement. Le déploiement d'une salle dédiée à la métropole lyonnaise (Urban Lab Erasme) ou aux entreprises est actuellement à l'étude. Les expériences réalisées devraient également servir à accroître la visibilité du site, ainsi qu'à des activités de vulgarisation scientifique. Par exemple, il serait possible de concevoir des animations telles que "données et vie privée", "données et mobilité", "interactions de rencontre", etc.
 
-Traduit avec www.DeepL.com/Translator (version gratuite)
 
