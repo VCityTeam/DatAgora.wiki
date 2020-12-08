@@ -23,7 +23,7 @@ Internal and external solicitations demonstrate the need for a strong center of 
 
 
 *** 
-# French part
+# Partie Française
 
 ## Principe de DatAgora : connaissances et savoir-faire pour mobiliser les données dans les processus d'apprentissage, d'aide à la décision et de diffusion des connaissances.
 
