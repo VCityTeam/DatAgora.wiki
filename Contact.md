@@ -6,6 +6,3 @@ If you want to reach us to provide feedbacks on our website or one  of our propo
 
 gilles.gesquiere (at) universite-lyon.fr
 
-## Phone : 
-
-+33 X XX XX XX XX
