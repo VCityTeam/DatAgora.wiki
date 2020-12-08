@@ -10,9 +10,9 @@ Ce dispositif permet de présenter une maquette sur laquelle sont projetée des 
 ### Plateforme Amigo
 La plateforme Amigo est une plateforme expérimentale autour de l’analyse de données massives de trajectoires issues de différentes sources de données : simulation numérique, GPS, flux vidéos, capteurs de mouvement. La particularité de la plateforme est de permettre une analyse de bout en bout, du stockage jusqu’à la visualisation des données dans le but de la détection/reconnaissance d’anomalies, modélisation ou communication scientifique. Cette installation a été conçue par [Romain Vuillemot](https://www.ec-lyon.fr/contacts/romain-vuillemot) et son équipe et est actuellement hébergée à l'Ecole Centrale de Lyon. Elle associe la réalité virtuelle à un mur d'écrans afin de capter et restituer la donnée.
  <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/AMIGO_room.jpg" width="300" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/AMIGO_screens.jpg" width="300" /> 
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/AMIGO_trajectories.png" width="460" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/AMIGO_room.jpg" width="200" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/AMIGO_screens.jpg" width="200" /> 
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/AMIGO_trajectories.png" width="310" />
 </p>
 
 [En savoir plus](https://amigocap.github.io/)
@@ -29,19 +29,19 @@ Un dispositif de mur d'écrans est également en cours de développement au sein
 
 ### Prototype 1 : Dispositif utilisé en 2019 pour la semaine de l'anthropocène de l'EUL
  <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_1.jpg" width="355" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_2.jpg" width="200" /> 
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_3.jpg" width="355" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_4.jpg" width="200" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_1.jpg" width="255" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_2.jpg" width="140" /> 
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_3.jpg" width="255" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2019_4.jpg" width="140" />
 </p>
 
 ### Prototype 2 : Dispositif 2020 pour la semaine de l'anthropocène de l'EUL
 
 <p float="left">
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_1.jpg" width="200" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_2.jpg" width="355" /> 
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_3.jpg" width="200" />
-  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_team.jpg" width="355" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_1.jpg" width="140" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_2.jpg" width="255" /> 
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_3.jpg" width="140" />
+  <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_team.jpg" width="255" />
 </p>
 
 ### Prototype 3 : Disposisif d'Expérimentation Mobile (LEM) 
