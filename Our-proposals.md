@@ -17,3 +17,6 @@ This section will give you a complete list of all the stations we have developpe
 This page tells you everything you need to know abouthow we manage projects. Informations about our data processing pipeline, management and collaboration methods are available .
 
 [Learn more](https://github.com/VCityTeam/DatAgora/wiki/Our-methodology)
+
+# Partie Française
+
