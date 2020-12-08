@@ -1,6 +1,3 @@
-# Available devices
-
-# Partie Française
 # Dispositifs disponibles
 
 ## Dispositif Totem (au laboratoire des Usages, Métropole de Lyon)
