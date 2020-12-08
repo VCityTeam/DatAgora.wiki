@@ -8,7 +8,7 @@
 
 ***
 
-# French part
+# Partie Française
 
 Les missions de DatAgora peuvent être très diversifiées, avec des approches diversifiées et la participation de nombreux partenaires. La donnée étant dorénavant une composante cruciale de nombreux champs d’études, nous sommes amenés à nous intéresser à de nombreux sujets.
 
