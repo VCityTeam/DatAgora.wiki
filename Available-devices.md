@@ -7,7 +7,10 @@ Ce dispositif permet de présenter une maquette sur laquelle sont projetée des 
 [En savoir plus](https://github.com/VCityTeam/DatAgora/wiki/technical_details)
 
 ## Dispositif mur d'écran
-Décrire les dispositifs Amigo et Aslan
+
+La plateforme Amigo est une plateforme expérimentale autour de l’analyse de données massives de trajectoires issues de différentes sources de données : simulation numérique, GPS, flux vidéos, capteurs de mouvement. La particularité de la plateforme est de permettre une analyse de bout en bout, du stockage jusqu’à la visualisation des données dans le but de la détection/reconnaissance d’anomalies, modélisation ou communication scientifique. Cette installation a été conçue par [Romain Vuillemot](https://www.ec-lyon.fr/contacts/romain-vuillemot) et son équipe et est actuellement hébergée à l'Ecole Centrale de Lyon.
+[En savoir plus](https://amigocap.github.io/)
+Un dispositif de mur d'écrans est également en cours de développement au sein du LabEx ASLAN dans le cadre du projet DatAgora.
 
 ## Dispositif d'expérimentation mobile
 
