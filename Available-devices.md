@@ -44,4 +44,5 @@ Un dispositif de mur d'écrans est également en cours de développement au sein
   <img src="https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Doc_Devices/Device_Anthropocene_2020_team.jpg" width="255" />
 </p>
 
-### Prototype 3 : Disposisif d'Expérimentation Mobile (LEM) 
+### Prototype 3 : Dispositif d'Expérimentation Mobile (LEM) 
+Ce dispositif est en cours de construction en collaboration étroite avec le laboratoire des Usages de la métropole de Lyon.
