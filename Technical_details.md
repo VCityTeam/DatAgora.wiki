@@ -1,9 +1,9 @@
 ## Modules used
  * Already in use
-   * [CityGML](https://github.com/VCityTeam/DatAgora/tree/master/CityGML) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
-   * [Lego City Counter](https://github.com/VCityTeam/DatAgora/tree/master/Lego-city-counter) : Help us to create the model in lego, with raycast that we throw on the 3r arrondissement CityGML and create a excel file wich is a simple matrix with the height on the coordinate x, y
-   * [City recognition](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
-   * [UD-VIZ](http://rict2.liris.cnrs.fr/UD-Viz/UD-Viz-Core/examples/DemoFull/Demo.html)
+   * [CityBlock](https://github.com/VCityTeam/DatAgora/wiki/Unity_GML_Parser_module) : Parser GML, we take the 3 rd arrondissement, more precisely the Part dieu district
+   * [Legonizer](https://github.com/VCityTeam/DatAgora/wiki/Legonizer_module) : Help us to create the model in lego, with raycast that we throw on the 3r arrondissement CityGML and create a excel file wich is a simple matrix with the height on the coordinate x, y
+   * [Mire](https://github.com/VCityTeam/DatAgora/wiki/Mire_module)
+   * [Data Viewer](https://github.com/VCityTeam/DatAgora/wiki/Data_Viewer_Module)
    * tangible table
 * In process
   * Providing a tangible table (to facilitate the interaction between stakeholder and help possible decisions)
