@@ -43,7 +43,7 @@ This module parse the urban data CityGML. It make the city in 3D on Unity so you
 
 [Source Code](https://github.com/VCityTeam/DatAgora)
 ***
-### City recognition : 
+### Mire 
 Recognition of blue rectangles (Buildings) and transform it in 3D on Unity. This module processing images to recognize on a white paper, blue rectangles that will simulates building on a future model. This buildings are integrate in a 3D view and you can move around it.
 [Exemple of use case ](https://www.youtube.com/watch?v=AbVM-ZPWpCQ) <br>
 
@@ -55,7 +55,7 @@ Recognition of blue rectangles (Buildings) and transform it in 3D on Unity. This
 
 [Source code](https://github.com/VCityTeam/DatAgora/tree/master/RecognitionCity)
 ***
-### Data Viewer : 
+### Data Viewer
 A web tool to visualize and interact with custom data layers.
 
 [Learn more](https://github.com/VCityTeam/DatAgora/wiki/Data_Viewer_Module)
