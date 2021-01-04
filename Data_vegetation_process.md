@@ -11,8 +11,14 @@ Cette page reprend les données utilisées ainsi que les traitements effectués.
   * ms:tcl_sytral.tcllignemf : lignes métro - création d'un buffer de largeur 20 m : Metro_Tampon
   * ms:abr_arbres_alignement.abrarbre : Arbres d'alignements déjà compris dans EVA 2015
   * ms:com_donnees_communales.comparcjardin_1_0_0 : parcs et jardins : déjà compris dans EVA 2015
-
   * Pourcentage de végétation à l'IRIS
+
+  * Calcul du masque de plantabilité
+    * Remarque : Le calcul est inexact car il y aurait des géométries invalides dans la couche EVA2015 ou Cadastrebatiment. 
+    * Le premier traitement consiste à soustraire des sols artificialisés les bâtiments.
+    * on enlève ensuite le buffer correspond aux routes
+    * Enlever les éléments liés à la sncf (gares, voies, ...)
+    * on soustrait ensuite les éléments sous-terrains bufferisés
   
 
 
