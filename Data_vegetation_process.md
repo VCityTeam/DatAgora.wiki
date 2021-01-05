@@ -19,6 +19,15 @@ Cette page reprend les données utilisées ainsi que les traitements effectués.
     * on enlève ensuite le buffer correspond aux routes
     * Enlever les éléments liés à la sncf (gares, voies, ...)
     * on soustrait ensuite les éléments sous-terrains bufferisés
+
+
+
+# Eléments descriptifs
+Sur EVA
+  * arborée, pour la végétation de plus de 3 mètres de haut ( = STRATE 1)
+  * arbustive, entre 1 et 3 mètres de haut (= STRATE 2)
+  * herbacée, inférieure à 1m (=STRATE 3)
+
   
 
 
