@@ -1,12 +1,13 @@
 DatAgora 
- - [[Main page / Page d'accueil|https://github.com/VCityTeam/DatAgora/wiki]]
- - [[DatAgora principle / Principes de DatAgora|https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle]]
+ - [[Page d'accueil/ Main page|https://github.com/VCityTeam/DatAgora/wiki]]
+ - [[Principes et fonctionnement de DatAgora/ DatAgora principle |https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle]]
+ - [[Composants techniques développés/ Available technical components|https://github.com/VCityTeam/DatAgora/wiki/Components]]
+ - [[Cas traités / Use-cases|https://github.com/VCityTeam/DatAgora/wiki/Use_case]]
 
  - [[Field of studies / Champs d'étude|https://github.com/VCityTeam/DatAgora/wiki/Field-of-studies]]
    - [[Game, mediation and public space / Jeu, médiation et espace public|https://github.com/VCityTeam/DatAgora/wiki/Game-mediation-and-public-space]]
    - [[Analysis of urban mobility flows / Analyse des flux de mobilité urbaine|https://github.com/VCityTeam/DatAgora/wiki/Analysis-of-urban-mobility-flows]]
    - [[Search in documentary corpora / Recherche dans des corpus documentaires|https://github.com/VCityTeam/DatAgora/wiki/Search-in-documentary-corpora]]
-   - [[Representations of Physical phénomenon / Représentation de phénomènes physiques|https://github.com/VCityTeam/DatAgora/wiki/Representations-of-Physical-phenomenon]]
    - [[Observations of the human interactions / Observations des interactions humaines|https://github.com/VCityTeam/DatAgora/wiki/Observations-of-the-exchanges]]
 
  - [[Our proposals / Nos propositions|https://github.com/VCityTeam/DatAgora/wiki/Our-proposals]]
