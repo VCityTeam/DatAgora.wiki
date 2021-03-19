@@ -4,11 +4,14 @@ Aujourd'hui, plusieurs projets ont été traités ou sont en cours d'instruction
 
 ### Végétaliser la ville
 Abstract
-- Lien vers projet Geonum
+- Lien vers projet Geonum : 2 lignes de résumé
 - Lien vers le projet LabXP
 - Lien vers le projet ECL (Dashboard)
 - Lien vers la semaine de l'anthropocène 2021
 - Lien vers le projet ECN
 
+### InteractionS 
+Abstract
+- Lien vers cahier des charges.
 
  
