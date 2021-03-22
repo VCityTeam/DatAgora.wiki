@@ -7,6 +7,9 @@ Abstract
 - Lien vers projet Geonum : 2 lignes de résumé
 - Lien vers le projet LabXP
 - Lien vers le projet ECL (Dashboard)
+- Lien vers le projet ECL (Qualification de la donnée)
+- Lien vers les projets POM
+- Lien vers le Canopée Remix
 - Lien vers la semaine de l'anthropocène 2021
 - Lien vers le projet ECN
 
