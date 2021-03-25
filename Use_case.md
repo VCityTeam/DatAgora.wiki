@@ -4,7 +4,7 @@ Aujourd'hui, plusieurs projets ont été traités ou sont en cours d'instruction
 
 ### Végétaliser la ville
 Abstract
-- Lien vers projet Geonum : 2 lignes de résumé
+- Lien vers projet Geonum : Projet d’étudiants du Master Géonum de l’UDL qui a pour objectif, à partir de couches de données urbaines, de fournir de nouvelles couches de données qui permettent de faire ressortir les points les plus importants que l’on souhaite mettre en évidence, mais également de produire de nouvelles valeurs statistiques.
 - Lien vers le projet LabXP : Il s'agit d'un projet de création de jeu vidéo réalisé par des étudiants de GAMAGORA. Il s'agit d'un prototype de jeu de gestion qui à pour but de gérer la végétation dans un environnement urbain. Il vise à montrer au joueur la complexité qu'il y a à gérer l'implantation et la maintenance des zones vertes en ville, en tenant compte de plusieurs paramètres environnementaux.  
 - Lien vers le projet ECL (Dashboard) : Ce projet réalisé par des étudiants de l'Ecole Centrale de Lyon permet la récupération de données en ligne ainsi que leur traitement afin de calculer différents indicateurs statistiques. Il permet de restituer ces informations sous la forme d'un tableau de bord modulable, qui peut comporter des éléments graphiques en plus de l'affichage de données brutes.
 - Lien vers le projet ECL (Qualification de la donnée) : Un autre projet d'étudiants de l'Ecole Centrale de Lyon qui sert à analyser des fichiers de données pour y détecter des incomplétudes, des doublons ou certaines erreurs d'écriture. Il permet également de faire un tri des données selon des valeurs maximales et minimales, et de comparer deux fichiers de données pour relever les différences entre les deux versions.
