@@ -73,4 +73,4 @@ Pour conclure, notre masque met en avant qu'il est possible d'exploiter une surf
 
 [Page précédente - III.3 - Couche finale](Geonum_20_Couche_finale)
 
-[Page suivante - IV.2.ii - Enjeux, limites, critiques](Geonum_20_Enjeux_limites_critiques)
+[Page suivante - IV.2.i - Enjeux, limites, critiques](Geonum_20_Enjeux_limites_critiques)
