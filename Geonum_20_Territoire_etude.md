@@ -45,6 +45,6 @@ Enfin, l’arrondissement comporte à son extrémité est le quartier de Montcha
 
 Par l’exemple du 3ème arrondissement, le travail doit être applicable à l’ensemble de la métropole et peut être réalisé sur d’autres territoires disposant des données similaires à celles utilisées. 
 
-[Description du projet](Geonum_20_Description_projet)
+[Page précédente - I.3.i - Description du projet](Geonum_20_Description_projet)
 
-[Pourquoi végétaliser dans l’espace urbain ?](Geonum_20_V%C3%A9g%C3%A9taliser_urbain)
+[Page suivante - I.3.iii - Pourquoi végétaliser dans l’espace urbain ?](Geonum_20_V%C3%A9g%C3%A9taliser_urbain)
