@@ -52,6 +52,6 @@ Sa mission est de répondre aux enjeux sociétaux et aux nouveaux défis posés 
 Le pari d’ERASME est de “faire avec”, avec frugalité, d’utiliser l’innovation ouverte et le design participatif, pour construire la métropole inclusive, apprenante et durable de demain.
 
 
-[Page précédente - I - Dans quelles démarches s’inscrit notre collaboration avec le projet DatAgora ?](https://github.com/VCityTeam/DatAgora/wiki/Demarche_projet)
+[Page précédente - I - Dans quelles démarches s’inscrit notre collaboration avec le projet DatAgora ?](Geonum_20_Demarche_projet)
 
-[Page suivante - I.2 - Les initiatives de départ du projet](https://github.com/VCityTeam/DatAgora/wiki/Initiatives_projet)
+[Page suivante - I.2 - Les initiatives de départ du projet](Geonum_20_Initiatives_projet)
