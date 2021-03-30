@@ -54,7 +54,7 @@ Notre sujet d'étude est celui de [La place de la végétation dans la ville](ht
 
    2. [Les initiatives de départ du projet](Geonum_20_Initiatives_projet)
        
-   3. [Les objectifs du projet](Geonum_20_Objectif_projet)
+   3. [Les objectifs du projet](Geonum_20_Objectifs_projet)
    
        1. [Description du projet](Geonum_20_Description_projet)
        2. [Le terrain d'étude](Geonum_20_Territoire_etude)
