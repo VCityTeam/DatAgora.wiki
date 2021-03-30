@@ -41,4 +41,4 @@ Plus d’information sur le projet DatAgora sont ici : https://github.com/VCityT
 
 Les étudiants seront encadrés par des personnes d’Erasme Urban Lab de la métropole de Lyon et de l’Université de Lyon. Des points réguliers seront proposés en distanciel ou présentiel.  Les éléments sont produits en open source et ce travail trouvera une visibilité sur le site DatAgora afin que les étudiants puissent montrer leur apport sur le projet.
 
-[Page suivante - I.1 - Les partenaires du projet](https://github.com/VCityTeam/DatAgora/wiki/Partenaire_projet)
+[Page suivante - I.1 - Les partenaires du projet](Geonum_20_Partenaire_projet)
