@@ -17,4 +17,4 @@ Aujourd’hui la plupart des grandes villes disposent d’une plateforme mettant
 
 [Page précédente - II.1 - Récupération des données](Geonum_20_Recuperation_donnees)
 
-[Page suivante - II.1.2 - Les données “privées”](Geonum_20_donnees_privees)
+[Page suivante - II.1.ii - Les données “privées”](Geonum_20_donnees_privees)
