@@ -104,9 +104,6 @@ V. [Visualisation des données](Visualisation_donnee)
 
 [Ressources bibliographiques](Bibliographie)
 
- [[Contacts|contact]]
-
-
 
 
 
