@@ -187,6 +187,6 @@ Obtention d’une couche de plantation potentielle, si on décide de réduire la
 
 
 
-[Ajout des couches et pré-traitement](Geonum_20_Pre_traitement_donnee)
+[Page précédente - III.1 - Ajout des couches et pré-traitement](Geonum_20_Pre_traitement_donnee)
 
 [Page suivante - III.3 - Couche finale](Geonum_20_Couche_finale)
