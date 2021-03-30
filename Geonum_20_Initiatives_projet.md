@@ -51,6 +51,6 @@ Pour aller plus loin : [https://blogs.grandlyon.com/plan-climat/](https://blogs.
 
 
 
-[Page précédente - I.1 - Les partenaires du projet](https://github.com/VCityTeam/DatAgora/wiki/Partenaire_projet)
+[Page précédente - I.1 - Les partenaires du projet](Geonum_20_Partenaires_projet)
 
-[Page suivante - I.3 - Les objectifs du projet](https://github.com/VCityTeam/DatAgora/wiki/Objectif_projet)
+[Page suivante - I.3 - Les objectifs du projet](Geonum_20_Objectifs_projet)
