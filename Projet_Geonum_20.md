@@ -70,7 +70,7 @@ Notre sujet d'étude est celui de [La place de la végétation dans la ville](ht
        
 II. Constitution et caractérisation de notre base de données
 
-   1. [Récupération des données](Geonum_20_Recuperation_donnee)
+   1. [Récupération des données](Geonum_20_Recuperation_donnees)
    
        1. [Les données disponibles en Open Source](Geonum_20_Donnees_opensource)
        1. [Les données “privées”](Geonum_20_donnees_privees)
