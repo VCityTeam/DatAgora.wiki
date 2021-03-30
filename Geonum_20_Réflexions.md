@@ -20,4 +20,4 @@ Suite à ces premières pistes, nous nous sommes questionnés sur les méthodes 
 
 [Page précédente - I.4.ii - Mise en place d’une problématique](https://github.com/VCityTeam/DatAgora/wiki/Geonum_20_Problématique)
 
-[Page suivante - II.1 - Récupération des données](Geonum_20_Recuperation_donnee)
+[Page suivante - II.1 - Récupération des données](Geonum_20_Recuperation_donnees)
