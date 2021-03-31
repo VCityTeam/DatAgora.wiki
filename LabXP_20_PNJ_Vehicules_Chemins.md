@@ -15,4 +15,4 @@ Les chemins sont des courbes de Bézier. Ils peuvent être édités dans Unity, 
 
 [Page précédente - II.1 - Caméras](LabXP_20_Cameras)
 
-[Page suivante - II.3](LabXP_20_Plantes)
+[Page suivante - II.3 - Plantes et placement](LabXP_20_Plantes)
