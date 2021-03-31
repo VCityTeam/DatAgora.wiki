@@ -3,6 +3,7 @@ DatAgora
  - [[Principes et fonctionnement de DatAgora/ DatAgora principle |https://github.com/VCityTeam/DatAgora/wiki/DatAgora-principle]]
  - [[Données et composants techniques/ Data and technical components|https://github.com/VCityTeam/DatAgora/wiki/Components]]
  - [[Données et Expérimentations / Experimentations|https://github.com/VCityTeam/DatAgora/wiki/Donn%C3%A9es-et-Exp%C3%A9rimentations]]
+ - Données et Agora
  - [[Field of studies / Champs d'étude|https://github.com/VCityTeam/DatAgora/wiki/Field-of-studies]]
    - [[Game, mediation and public space / Jeu, médiation et espace public|https://github.com/VCityTeam/DatAgora/wiki/Game-mediation-and-public-space]]
    - [[Analysis of urban mobility flows / Analyse des flux de mobilité urbaine|https://github.com/VCityTeam/DatAgora/wiki/Analysis-of-urban-mobility-flows]]
