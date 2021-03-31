@@ -11,3 +11,8 @@ La plupart des plantes (arbres, fleurs et buissons) ont été créé à l'aide d
 Plantes avec SpeedTree:
 
 ![SpeedTree](https://github.com/VCityTeam/DatAgora/blob/master/Pictures/Img_LabXP_20/Plants.png)
+
+[Page précédente - II.7 - Menu principal](LabXP_20_Menu)
+
+[Page suivante - IV.1 - Managers](LabXP_20_Managers)
+
