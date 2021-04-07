@@ -49,8 +49,8 @@ Nous expliquerons dans une première partie ces indicateurs, la méthode que nou
 
 ## Sommaire de ce wiki
 * [Accueil](VegetaLyon)
-* [Méthodes de travail](VegetaLyon_Méthodologie)
-  * [Données d'ombre](VegetaLyon_Données-d-ombre)
+* [Méthodes de travail](VegetaLyon_Methodologie)
+  * [Données d'ombre](VegetaLyon_Donnees-d-ombre)
   * [Toits végétalisés](VegetaLyon_Toits)
   * [Vision arborée](VegetaLyon_biophi)
   * [Proximité aux arbres](VegetaLyon_Proximite-aux-arbres)
