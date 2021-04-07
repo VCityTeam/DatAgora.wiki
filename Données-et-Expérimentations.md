@@ -20,7 +20,7 @@ Un ensemble de projets a été instruit en ce sens.
 
 - Lien vers la semaine de l'anthropocène 2021 : La semaine de l'anthropocène est un évènement organisé depuis deux ans par l’École urbaine de Lyon, qui rassemble des participants aux profils très divers autour de différentes activités (tables rondes, ateliers, expositions,...) qui traitent de l'impact de l'homme sur son environnement.
 
-- Lien vers le projet ECN
+- Lien vers le [projet ECN VegetaLyon](VegetaLyon)
 
 ### Développement de composants
 - Lien vers le projet POM 1 : Ces trois projets son réalisés par des étudiants de l'Université Lyon 1. Ces trois projets ont pour but de fournir des briques logicielles répondant chacune à un besoin précis. La première doit permettre de parser des données GML pour obtenir un modèle 3D.
