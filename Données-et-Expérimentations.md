@@ -16,8 +16,6 @@ Un ensemble de projets a été instruit en ce sens.
 
 - Lien vers le projet ECL (Dashboard) : Ce projet réalisé par des étudiants de l'Ecole Centrale de Lyon permet la récupération de données en ligne ainsi que leur traitement afin de calculer différents indicateurs statistiques. Il permet de restituer ces informations sous la forme d'un tableau de bord modulable, qui peut comporter des éléments graphiques en plus de l'affichage de données brutes.
 
-- Lien vers le projet ECL (Qualification de la donnée) : Un autre projet d'étudiants de l'Ecole Centrale de Lyon qui sert à analyser des fichiers de données pour y détecter des incomplétudes, des doublons ou certaines erreurs d'écriture. Il permet également de faire un tri des données selon des valeurs maximales et minimales, et de comparer deux fichiers de données pour relever les différences entre les deux versions.
-
 - Lien vers le Canopée Remix : Le Canopée Remix est un évènement organisé par la métropole de Lyon du 10 au 13 novembre 2020 et qui a eu pour but de réfléchir à la création de plusieurs initiatives autour de la végétation en ville. Plus de 100 participants y ont collaborer pour proposer 8 prototypes de projets d'actions collectives, de sensibilisation et d'enseignement ou encore de gestion et d'entretien de la végétation.  
 
 - Lien vers la semaine de l'anthropocène 2021 : La semaine de l'anthropocène est un évènement organisé depuis deux ans par l’École urbaine de Lyon, qui rassemble des participants aux profils très divers autour de différentes activités (tables rondes, ateliers, expositions,...) qui traitent de l'impact de l'homme sur son environnement.
@@ -30,6 +28,8 @@ Un ensemble de projets a été instruit en ce sens.
 - Lien vers le projet POM 2: La seconde doit  permettre de créer à partir d'un modèle 3D une représentation en voxels.
 
 - Lien vers le projet POM 3: Enfin, la troisième vise à reconstruire un modèle 3D dans Minecraft.
+
+- Lien vers le projet ECL (Qualification de la donnée) : Un autre projet d'étudiants de l'Ecole Centrale de Lyon qui sert à analyser des fichiers de données pour y détecter des incomplétudes, des doublons ou certaines erreurs d'écriture. Il permet également de faire un tri des données selon des valeurs maximales et minimales, et de comparer deux fichiers de données pour relever les différences entre les deux versions.
 
 
 ### Interactions 
