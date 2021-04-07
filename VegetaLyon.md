@@ -48,20 +48,20 @@ Le résultat que nous cherchons à obtenir devra permettre à des experts de dé
 Nous expliquerons dans une première partie ces indicateurs, la méthode que nous avons utilisée pour les mettre en place et leur implémentation en `Python`. Dans une seconde partie, nous reviendrons sur nos résultats et les conclusions que nous pouvons en tirer. Enfin, nous présenterons une discussion autour des différents points qui ont pu nous limiter ou qui peuvent être approfondis dans une suite sur ce travail.
 
 ## Sommaire de ce wiki
-* [Accueil](./Home)
-* [Méthodes de travail](./Méthodologie)
-  * [Données d'ombre](./Données-d'ombre)
-  * [Toits végétalisés](./Toits)
-  * [Vision arborée](./biophi)
-  * [Proximité aux arbres](./Proximité-aux-arbres)
-* [Résultats](./Résultats)
-  * [Résultats sur les ombres](./Résultats-ombre)
-  * [Résultats sur les toits végétalisés](./Résultats-Toits)
-  * [Résultats sur les visions arborée](./Résultats-Vision)
-* [Ressources](./Ressources)
-  * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
-  * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)
-* [Remerciements](./Remerciements)
+* [Accueil](VegetaLyon)
+* [Méthodes de travail](VegetaLyon_Méthodologie)
+  * [Données d'ombre](VegetaLyon_Données-d-ombre)
+  * [Toits végétalisés](VegetaLyon_Toits)
+  * [Vision arborée](VegetaLyon_biophi)
+  * [Proximité aux arbres](VegetaLyon_Proximite-aux-arbres)
+* [Résultats](VegetaLyon_Résultats)
+  * [Résultats sur les ombres](VegetaLyon_Resultats-ombre)
+  * [Résultats sur les toits végétalisés](VegetaLyon_Resultats-Toits)
+  * [Résultats sur les visions arborée](VegetaLyon_Resultats-Vision)
+* [Ressources](VegetaLyon_Ressources)
+  * [Mémoire de Barbara Tolino](VegetaLyon_Memoire-de-Barbara-TOLINO)
+  * [Résumé des modèles économiques pour Canopée](VegetaLyon_Resume-des-modeles-economiques-pour-Canopee)
+* [Remerciements](VegetaLyon_Remerciements)
 
 ## Contact
 
