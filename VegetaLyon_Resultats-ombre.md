@@ -1,5 +1,5 @@
 ## Introduction
-Cette page présente les résultats obtenus par l'algorithme sur les [ombres](./Données-d'ombre). Nous allons ici présenter la carte de nos résultats avant de l'expliquer. Enfin, nous montrerons l'usage qui peut être fait d'une telle carte.
+Cette page présente les résultats obtenus par l'algorithme sur les [ombres](VegetaLyon_Donnees-d-ombre). Nous allons ici présenter la carte de nos résultats avant de l'expliquer. Enfin, nous montrerons l'usage qui peut être fait d'une telle carte.
 
 ## Carte des résultats
 [[images/Ombres.png]]
@@ -15,7 +15,7 @@ Ci-après nous avons présenté la même carte en rajoutant un fond de carte OSM
 ## Comment utiliser ces cartes ?
 Une fois que nous avons utilisé une telle carte, la question que nous pouvons nous poser est l'usage que nous pouvons en faire. En effet, une telle carte n'est pas forcément très parlante.
 
-Toutefois, comme expliqué dans notre [méthode](./Données-d'ombre), nous avons limité la grille aux points hors des chaussées des routes et hors des parcs qui sont déjà arborés. Ainsi, les points restants ne sont que des points où il est possible de planter des arbres sans trop déranger.
+Toutefois, comme expliqué dans notre [méthode](VegetaLyon_Donnees-d-ombre), nous avons limité la grille aux points hors des chaussées des routes et hors des parcs qui sont déjà arborés. Ainsi, les points restants ne sont que des points où il est possible de planter des arbres sans trop déranger.
 
 Ensuite, cette carte permet de visualiser des zones, davantage que des points. En effet, si un point est presque toujours au soleil mais que les points qui lui sont voisins ne le sont pas, il est assez intuitif de se dire qu'un arbre planté à un tel endroit ne sera pas aussi efficace qu'un arbre planté dans une zone sans aucune ombre.
 
