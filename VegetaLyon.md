@@ -54,7 +54,7 @@ Nous expliquerons dans une première partie ces indicateurs, la méthode que nou
   * [Toits végétalisés](VegetaLyon_Toits)
   * [Vision arborée](VegetaLyon_biophi)
   * [Proximité aux arbres](VegetaLyon_Proximite-aux-arbres)
-* [Résultats](VegetaLyon_Résultats)
+* [Résultats](VegetaLyon_Resultats)
   * [Résultats sur les ombres](VegetaLyon_Resultats-ombre)
   * [Résultats sur les toits végétalisés](VegetaLyon_Resultats-Toits)
   * [Résultats sur les visions arborée](VegetaLyon_Resultats-Vision)
