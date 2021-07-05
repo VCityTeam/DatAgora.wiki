@@ -1,1 +1,1 @@
-Welcome to the DatAgora wiki!
+Content is in https://github.com/VCityTeam/DatAgora 
